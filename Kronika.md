@@ -28,7 +28,7 @@ Równo dwadzieścia pięć lat później, 13 lipca 1380 roku, wielki mistrz odd
 
 Wielki mistrz daje całą wieś Jakubowi von Gunttirsberg. Druk z 1921 roku. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W 1401 roku następny mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg. Rola dalej była licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1401 roku inny wielki mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg. Rola dalej była licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### List z czterema godzinami
 
@@ -140,7 +140,7 @@ W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. 
 
 Potem majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [36](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
 
-W czerwcu pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
+W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
 W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [48](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
 
@@ -154,7 +154,7 @@ Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z 
 
 ### Ziemia dla ludzi z małym kapitałem
 
-Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [48](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [48](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
 ### Lodowiec, fiołek i ryby
 
@@ -182,7 +182,7 @@ Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/pre
 
 Dwór i wieś były wciąż osobno. W kalendarzu na 1927 rok gmina Woltersdorf ma czternastu mieszkańców i własnego przewodniczącego. [56](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/) We dworze żyło 236 osób. [57](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) Niedługo potem wszystko połączono, razem z Kiełpinkiem. Połączoną gminą kierował Rakow. [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) W 1939 roku mieszkały tu 322 osoby. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-### Dwoje nauczycieli
+### Dwie klasy, dwa wyznania
 
 W 1927 roku do szkoły chodziło 73 dzieci, 41 ewangelickich i 32 katolickich. Uczyły się w dwóch klasach. Jeden nauczyciel był ewangelikiem, drugi katolikiem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -204,7 +204,7 @@ Na mapie z 1940 roku jezioro świętego Andrzeja nazywa się Dorf-See, wiejski
 
 ### Pierwsza gmina
 
-Tuż po wojnie Kiełpino było przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [62](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+Tuż po wojnie Kiełpin, zapisywany wtedy jako Kiełpino, był przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [62](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Dziesięć hektarów żyta
 
@@ -426,7 +426,7 @@ Tu też sypano w sylwestra owies dla myszy. [59](https://archive.org/details/dl
 
 Tu w lutym 1903 roku pociąg ratunkowy przywiózł podróżnych z zaspy. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wokół jeziora świętego Andrzeja
 
