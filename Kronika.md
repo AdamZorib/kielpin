@@ -84,7 +84,7 @@ Mapa Schröttera. Na północny wschód od wsi leży „Alt Woltersdorf”. [12]
 
 ### Syn budowniczego
 
-Potem wieś kupił Jan Piotr Joede. Jego ojciec był budowniczym Radziwiłłów na zamku w Człuchowie. Syn ożenił się z wdową po młynarzu i dorobił się majątku. Udowodnił też, że ma prawo do szlacheckiego nazwiska Koniecpolski. Jego syn pisał się już von Joeden-Koniecpolski. [13](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Kolejnym właścicielem był Jan Piotr Joede, który zmarł w 1819 roku. Jego ojciec był budowniczym Radziwiłłów na zamku w Człuchowie. Syn ożenił się z wdową po młynarzu i dorobił się majątku. Udowodnił też, że ma prawo do szlacheckiego nazwiska Koniecpolski. Jego syn pisał się już von Joeden-Koniecpolski. [13](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 W 1832 roku majątek był do wydzierżawienia, razem z sąsiednim Kiełpinkiem. Przyjść mieli tylko ci, którzy zapłacą za rok z góry. [17](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=504) Cztery lata później dziedzic szukał dzierżawców polowania, ryb i smolarni, którą trzeba było dopiero założyć. Oraz dwóch dobrych strażników leśnych, których stać na kaucję. [18](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=168)
 
@@ -138,7 +138,7 @@ W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. 
 
 ### Rok w ogłoszeniach
 
-Potem majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [36](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
+Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [36](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
 
 W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
