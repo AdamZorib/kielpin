@@ -8,7 +8,7 @@ Kiełpin leży na północ od Człuchowa, przy drodze do [Polnicy](https://adamz
 
 ### Granica przy drodze
 
-Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy pobliskiego Brzeźna dostali pole. Jego granica biegła wzdłuż drogi, „którą chodzi się do Chojnic”, aż do granicy wsi Waltersdorff. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy pobliskiego [Brzeźna](https://adamzorib.github.io/brzezno/) dostali pole. Jego granica biegła wzdłuż drogi, „którą chodzi się do Chojnic”, aż do granicy wsi Waltersdorff. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### „Abyśmy nie zapomnieli o duszach”
 
@@ -40,7 +40,7 @@ Mistrz był w drodze, więc list go gonił. Po drodze dopisywano na nim dzień 
 
 ### Więcej niż połowa pusta
 
-W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i Czarnoszyce. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/). [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 ### Dzwon
 
@@ -426,7 +426,7 @@ Tu też sypano w sylwestra owies dla myszy. [59](https://archive.org/details/dl
 
 Tu w lutym 1903 roku pociąg ratunkowy przywiózł podróżnych z zaspy. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wokół jeziora świętego Andrzeja
 
