@@ -66,7 +66,7 @@ Spór o ryby opisany w książce z 1909 roku. [9](https://polona.pl/preview/
 
 Anton von dem Borne urodził się w Kiełpinie w 1729 roku jako syn dziedzica. Był oficerem. Majątek sprzedał, bo miał długi. W 1789 roku opowiedział, co było dalej. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
 
-Ma sześćdziesiąt lat. On i jego rodzeństwo popadli w biedę. Na życie musiał zarabiać „na służbie u panów”. W Białym Borze dzierżawił pole księdza za pięćdziesiąt talarów, ale przyszły nieszczęścia, zwłaszcza pożar. Potem mieszkał w [Drzonowie](https://adamzorib.github.io/drzonowo/) i [Lędyczku](https://adamzorib.github.io/ledyczek/). [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
+Ma sześćdziesiąt lat. On i jego rodzeństwo popadli w biedę. Na życie musiał zarabiać „na służbie u panów”. W [Białym Borze](https://adamzorib.github.io/bialy-bor/) dzierżawił pole księdza za pięćdziesiąt talarów, ale przyszły nieszczęścia, zwłaszcza pożar. Potem mieszkał w [Drzonowie](https://adamzorib.github.io/drzonowo/) i [Lędyczku](https://adamzorib.github.io/ledyczek/). [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
 
 Jego druga żona Marianna była córką rzemieślnika, który robił sita. Wniosła trzydzieści talarów. Za te pieniądze otworzyli mały handel. Na koniec siostra pomogła mu osiąść w Trzebiatkowej. Tam umarł w 1796 roku jako gorzelnik. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) Jego syn Franz Carl został radcą kancelarii w Berlinie. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
 
