@@ -36,6 +36,20 @@ W 1429 roku wielki mistrz chciał, żeby rycerze i miasta w Nowej Marchii z�
 
 Mistrz był w drodze, więc list go gonił. Po drodze dopisywano na nim dzień i godzinę. Elbląg, sobota, druga po południu. Bałga, niedziela, dziewiąta rano. Brandenburg nad zalewem, niedziela, druga po południu. Królewiec, niedziela, szósta wieczorem. Waldau za Królewcem, poniedziałek, już bez godziny. [7](https://archive.org/details/oapen-20.500.12657-47746) Jaka to była sprawa w Kiełpinie, list nie mówi.
 
+### Byle nie mnichom
+
+Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, nie wiemy.
+
+Potem Eckart von Güntersberg zaczął szukać kupca na wieś. W grudniu 1446 roku następny mistrz odpisał mu z Człuchowa, że nie ma nic przeciwko temu, żeby kupił ją krzyżacki urzędnik ze Świdwina. [92](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=198)
+
+Do sprzedaży nie doszło. 19 lipca 1448 roku mistrz napisał z Malborka, że zakon tej wsi nie potrzebuje. Eckart może ją sprzedać komuś świeckiemu, ale nie [kartuzom](https://adamzorib.github.io/czarne/slownik.html#kartuz). Duchownym zakon z zasady niczego nie sprzedaje i nie nadaje. [93](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=217) Pewnie więc to kartuzi chcieli kupić Kiełpin.
+
+![„Nie kartuzom”](assets/kartuzi1448.webp)
+
+Streszczenie listu wielkiego mistrza z 19 lipca 1448 roku. W czwartym i piątym wierszu: wieś „Waltersdorf bei Schlochau” można sprzedać świeckiemu, „nicht aber an die Karthäuser”. Druk z 1895 roku. [93](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=217)
+
+W grudniu 1450 roku komtur wiózł do mistrza kartkę ze spisem spraw. Zapisano na niej też: „wieś Walterdorf (jezioro i owies)”. [94](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=230) Kto w końcu kupił wieś i kiedy, nie wiemy.
+
 ## 1454–1772 · Ksiądz i cudze ryby
 
 ### Więcej niż połowa pusta
@@ -76,7 +90,7 @@ Zeznanie Antona von dem Borne w historii jego rodu. Druk z 1887 roku. [10](ht
 
 ### Kościół z belek i gliny
 
-Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Czy wieś stała najpierw tam, nie wiemy.
+Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Potem nazywano je Johannisthal. Leksykon z 1846 roku podaje tam jeden dom i dziesięć osób. [98](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=474) Czy wieś stała najpierw tam, nie wiemy.
 
 ![Woltersdorf i stary Woltersdorf](assets/mapa17961802.webp)
 
@@ -137,6 +151,12 @@ W 1871 roku mieszkało tu 227 osób. Aż 209 z nich w dobrach dworskich, a�
 ![Dwór przy stacji](assets/dwor2009.webp)
 
 Dwór w Kiełpinie. Fot. VManteuffel, CC BY-SA 4.0, Wikimedia Commons. [82](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg)
+
+### Bank od rumuńskiej kolei
+
+Berlińska spółka, która miała Kiełpin, nazywała się Jos. Jaques. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Najpewniej był to bank, o którym w 1871 roku pisały niemieckie gazety. Miał przechować pieniądze na budowę kolei w Rumunii. Kiedy to sprawdzono, nie było ani gotówki, ani dobrych weksli. Leżały tylko skrypty dłużne przedsiębiorcy Strousberga na dziewięć milionów talarów. Zastawem były czeskie dobra, berlińska targowica i cytadela w Antwerpii. Rumuński rząd poszedł do sądu. [95](https://www.digitale-sammlungen.de/de/view/bsb10943882?page=83)
+
+15 listopada 1875 roku ogłoszono w Berlinie upadłość banku. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269) Dziesięć miesięcy później pod młotek miał pójść majątek w Kiełpinie. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
 
 ### Jeden nauczyciel
 
@@ -226,6 +246,8 @@ W maju 1969 roku gazeta opisała tutejszego traktorzystę. Po pracy został na
 
 ### Szkoła i przystanek
 
+W lipcu 1971 roku PGR w Kiełpinie jako pierwszy w powiecie zawiózł do magazynu nowe żyto, w poniedziałek sześć ton. Ta sama gazeta pisała, że pracownicy skarżą się na sklep. Często brakowało podstawowych produktów i czegoś zimnego do picia. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086)
+
 W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, przystanek PKS, PKP oraz szkoła 4-klasowa na miejscu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) W sierpniu zajrzała tu gazeta. Rzepak był już zebrany. Pięć kombajnów szykowano do żyta, a na deszcz czekały dwie suszarnie. Dyrektor liczył, że skończą w dwa tygodnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
 W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
@@ -270,6 +292,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 I 1429** — List o dwóch braciach z „Walterstorff”. [7](https://archive.org/details/oapen-20.500.12657-47746)
 
+**4 VII 1439** — Wielki mistrz darowuje owies z wsi. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160)
+
+**19 VII 1448** — Wieś można sprzedać, ale nie kartuzom. [93](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=217)
+
 **1566** — Data na dzwonie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **1570** — Z 60 łanów 34 są puste. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
@@ -293,6 +319,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1870/1871** — Skarga kowala Senskego na Chojnice. [26](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390)
 
 **1 XII 1871** — Spis: 227 osób, z tego 209 w dobrach. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**15 XI 1875** — Upada berliński bank Jaques. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269)
 
 **9 IX 1876** — Licytacja majątku berlińskiej spółki. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
 
@@ -319,6 +347,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1947** — 27 rodzin polskich i 4 ukraińskie. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **V 1969** — „Ursus” rozbija się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+
+**VII 1971** — Pierwsze żyto w powiecie. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086)
 
 **II 1989** — Pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
@@ -761,6 +791,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    S. 89: 8 i 10 VIII 1887: jezioro w Woltersdorf, staw i sześć małych stawków. — Odczyt ze skanu · XII 2026
+
+90. [Schriften des Vereins für Geschichte der Neumark, t. 3, 1895, s. 154, nr 905](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) · DE  
+   Streszczenie listu Eggharda, Jacoba i Hinryka von Güntersberg z Kalisza Pomorskiego, około 1440 roku, z kartką o „owsie panieńskim” z Wolterstorp. — Odczyt ze skanu · XII 2026
+
+91. [Schriften des Vereins für Geschichte der Neumark, t. 3, 1895, s. 150, nr 883](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) · DE  
+   Streszczenie dokumentu z 4 lipca 1439 roku: wielki mistrz zwalnia Güntersbergów z owsa z Waltersdorfu. — Odczyt ze skanu · XII 2026
+
+92. [Schriften des Vereins für Geschichte der Neumark, t. 3, 1895, s. 188, nr 1119 i 1120](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=198) · DE  
+   Streszczenia dwóch listów wielkiego mistrza z 9 grudnia 1446 roku o kupnie Waltersdorfu. — Odczyt ze skanu · XII 2026
+
+93. [Schriften des Vereins für Geschichte der Neumark, t. 3, 1895, s. 207, nr 1244](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=217) · DE  
+   Streszczenie listu wielkiego mistrza z 19 lipca 1448 roku: wieś można sprzedać świeckiemu, ale nie kartuzom. — Odczyt ze skanu · XII 2026
+
+94. [Schriften des Vereins für Geschichte der Neumark, t. 3, 1895, s. 220, nr 1324](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=230) · DE  
+   Streszczenie spisu spraw dla wielkiego mistrza z grudnia 1450 roku. Jest wśród nich Waltersdorf, jezioro i owies. — Odczyt ze skanu · XII 2026
+
+95. [„Daheim”, rocznik 8, nr 5, s. 73](https://www.digitale-sammlungen.de/de/view/bsb10943882?page=83) · DE  
+   Artykuł o rumuńskich obligacjach kolejowych, Strousbergu i berlińskim banku Jaques. — Odczyt ze skanu · XII 2026
+
+96. [„Allgemeine Zeitung”, dodatek handlowy, 17 listopada 1875, s. 1079](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269) · DE  
+   Wiadomość z Berlina: otwarto upadłość banku Jos. Jaques. — Odczyt ze skanu · XII 2026
+
+97. [„Głos Słupski”, nr 209, lipiec 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086) · PL  
+   Pierwsze dostawy żyta z PGR w Kiełpinie i skargi na zaopatrzenie sklepów. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1846](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=474) · DE  
+   Hasło Johannisthal, dawniej Alt-Woltersdorf: jeden dom, dziesięciu mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
