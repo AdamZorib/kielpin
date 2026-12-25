@@ -38,7 +38,7 @@ Mistrz był w drodze, więc list go gonił. Po drodze dopisywano na nim dzień 
 
 ### Byle nie mnichom
 
-Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, nie wiemy.
+Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, nie wiemy. W [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#marcin), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewie podobną daninę nazywano owsem niewieścim. [99](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może chodziło o to samo.
 
 Potem Eckart von Güntersberg zaczął szukać kupca na wieś. W grudniu 1446 roku następny mistrz odpisał mu z Człuchowa, że nie ma nic przeciwko temu, żeby kupił ją krzyżacki urzędnik ze Świdwina. [92](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=198)
 
@@ -818,6 +818,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1846](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=474) · DE  
    Hasło Johannisthal, dawniej Alt-Woltersdorf: jeden dom, dziesięciu mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [P. Panske, Handfesten der Komturei Schlochau, 1921, uwaga o owsie](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 211–213: owies „vrowenhabir” w Gwieździnie, Rzeczenicy i Przechlewie i jego znaczenie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
