@@ -100,6 +100,10 @@ W 1849 roku Michael Daer z Woltersdorfu wysłał petycję do parlamentu w Be
 
 „Michael Daer i towarzysze” w spisie pruskiego parlamentu. [19](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=308)
 
+### Inżynier od kolei
+
+Heinrich Klamroth, syn właściciela majątku, urodził się w Kiełpinie 12 kwietnia 1845 roku. W 1864 roku zdał maturę w Szczecinku. Został inżynierem kolejowym i w 1907 roku mieszkał w Berlinie. [88](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39)
+
 ### Medal i lista strat
 
 W styczniu 1866 roku sołtys Hintz dostał odznakę od króla. [20](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=282) Pół roku później nazwa wsi znów była w druku, tym razem na liście strat.
@@ -137,6 +141,10 @@ Dwór w Kiełpinie. Fot. VManteuffel, CC BY-SA 4.0, Wikimedia Commons. [82](htt
 ### Jeden nauczyciel
 
 W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. Miał dwadzieścia pięć lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+
+### Dwa deszczowe dni
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. Do Kiełpina trafił na niepogodę. 8 sierpnia rano padało, a on zbadał jezioro przy wsi. Zapisał turzycę, przy której w sprawozdaniu stoi dopisek „rzadka!”. 10 sierpnia znów padało. Wrócił i obejrzał wiejski staw oraz sześć mniejszych, na południe od niego. [89](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 ### Rok w ogłoszeniach
 
@@ -747,6 +755,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+88. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39) · DE  
+   S. 38: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+89. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   S. 89: 8 i 10 VIII 1887: jezioro w Woltersdorf, staw i sześć małych stawków. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
