@@ -8,7 +8,7 @@ Kiełpin leży na północ od [Człuchowa](https://adamzorib.github.io/czluchow/
 
 ### Granica przy drodze
 
-Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy pobliskiego [Brzeźna](https://adamzorib.github.io/brzezno/) dostali pole. Jego granica biegła wzdłuż drogi, „którą chodzi się do Chojnic”, aż do granicy wsi Waltersdorff. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy pobliskiego Brzeźna dostali pole. Jego granica biegła wzdłuż drogi, „którą chodzi się do Chojnic”, aż do granicy wsi Waltersdorff. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### „Abyśmy nie zapomnieli o duszach”
 
@@ -189,6 +189,10 @@ W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 
 ### Lodowiec, fiołek i ryby
 
 Wzgórza koło wsi usypał lodowiec. W 1901 roku opisał je geolog Günther Maas: żwirowe pagórki, kotły i rynny. [48](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) Kilkanaście lat wcześniej botanicy zapisali fiołek torfowy znad tutejszego jeziora. [47](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) A do jeziora wpuszczono w 1890 roku sieję z wylęgarni w Człuchowie. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311)
+
+### Którędy pójdzie kolej?
+
+W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część powiatu. Komisja chciała, żeby tor zaczynał się w [Brzeźnie](https://adamzorib.github.io/brzezno/). Dworzec w Człuchowie leżał jej zdaniem źle, bo wokół są duże jeziora. Mieszkańcy Człuchowa zaprotestowali. Jednym z ich argumentów był Kiełpin: tor z Człuchowa przechodziłby koło tutejszego majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Kiedy w 1902 roku kolej ruszyła, zaczynała się właśnie w Człuchowie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
 ### Pociąg w zaspie
 
@@ -821,6 +825,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [P. Panske, Handfesten der Komturei Schlochau, 1921, uwaga o owsie](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 211–213: owies „vrowenhabir” w Gwieździnie, Rzeczenicy i Przechlewie i jego znaczenie. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
+   Wiadomość z Człuchowa z 26 marca: spór o początek nowej kolei — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
