@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro dla świętego Andrzeja
 
-Kiełpin leży na północ od Człuchowa, przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Kiełpin leży na północ od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Granica przy drodze
 
@@ -426,7 +426,7 @@ Tu też sypano w sylwestra owies dla myszy. [59](https://archive.org/details/dl
 
 Tu w lutym 1903 roku pociąg ratunkowy przywiózł podróżnych z zaspy. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wokół jeziora świętego Andrzeja
 
