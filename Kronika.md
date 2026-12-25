@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro dla świętego Andrzeja
 
-Kiełpin leży na północ od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Kiełpin leży na północ od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Granica przy drodze
 
@@ -14,7 +14,7 @@ Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy 
 
 13 lipca 1355 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich de Thaba wydał dokument. Sołtys Henryk Steynberg dostał 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do zasiedlenia. Sześć było jego. Gospodarze mieli płacić z łanu osiem [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury i pracować dla zamku trzy dni w roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Komtur dopisał, że nie chce zapomnieć o duszach wiernych. Dał księdzu cztery łany. A kościołowi świętego Andrzeja całe jezioro Culpin. Sołtys i ksiądz mogli w nim łowić, ale tylko małym sprzętem i na własny stół. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół świętego Andrzeja stoi w Kiełpinie do dziś. [79](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+Komtur dopisał, że nie chce zapomnieć o duszach wiernych. Dał księdzu cztery łany. A kościołowi świętego Andrzeja całe jezioro Culpin. Sołtys i ksiądz mogli w nim łowić, ale tylko małym sprzętem i na własny stół. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół świętego Andrzeja stoi w Kiełpinie do dziś. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
 ![„Samo jezioro Culpin daliśmy kościołowi”](assets/przywilej1355.webp)
 
@@ -44,7 +44,7 @@ W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffe
 
 ### Dzwon
 
-Z tego czasu jest dzwon. Ma datę 1566. Być może wisiał najpierw w innym kościele. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Jeszcze o nim opowiemy.
+Z tego czasu jest dzwon. Ma datę 1566. Być może wisiał najpierw w innym kościele. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Jeszcze o nim opowiemy.
 
 ### Bez księdza
 
@@ -76,7 +76,7 @@ Zeznanie Antona von dem Borne w historii jego rodu. Druk z 1887 roku. [10](ht
 
 ### Kościół z belek i gliny
 
-Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Czy wieś stała najpierw tam, nie wiemy.
+Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Czy wieś stała najpierw tam, nie wiemy.
 
 ![Woltersdorf i stary Woltersdorf](assets/mapa17961802.webp)
 
@@ -120,53 +120,55 @@ Sąd ogłasza przymusową sprzedaż majątku barona. [23](https://www.digitale-s
 
 ### Kowal chce do miasta
 
-Kowal Joseph Senske chciał postawić dom w Chojnicach. Miasto odmówiło. Zimą 1870 na 1871 rok poskarżył się sejmowi w Berlinie. [25](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390) Jak to się skończyło, nie wiemy.
+Kowal Joseph Senske chciał postawić dom w Chojnicach. Miasto odmówiło. Zimą 1870 na 1871 rok poskarżył się sejmowi w Berlinie. [26](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390) Jak to się skończyło, nie wiemy.
+
+W marcu 1870 roku dwór ogłosił w gdańskiej gazecie, że ma na sprzedaż trzydzieści tłustych wołów i 150 tłustych skopów, czyli kastrowanych baranów. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604394/page/n1/mode/1up)
 
 ## 1871–1918 · Dwór szuka ludzi
 
 ### Prawie wszyscy we dworze
 
-W 1871 roku mieszkało tu 227 osób. Aż 209 z nich w dobrach dworskich, a tylko osiemnaście na własnych gospodarstwach. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Właściciele szybko się zmieniali. Berlińska spółka upadła i w 1876 roku majątek poszedł na licytację, na miejscu we wsi, o trzeciej po południu. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Kupił go Franz Preußler. Kilka miesięcy później szukał w gazecie kogoś, kto odbierze mleko od osiemdziesięciu krów. [29](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up)
+W 1871 roku mieszkało tu 227 osób. Aż 209 z nich w dobrach dworskich, a tylko osiemnaście na własnych gospodarstwach. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Właściciele szybko się zmieniali. Berlińska spółka upadła i w 1876 roku majątek poszedł na licytację, na miejscu we wsi, o trzeciej po południu. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Kupił go Franz Preußler. Kilka miesięcy później szukał w gazecie kogoś, kto odbierze mleko od osiemdziesięciu krów. [30](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up)
 
 ![Dwór przy stacji](assets/dwor2009.webp)
 
-Dwór w Kiełpinie. Fot. VManteuffel, CC BY-SA 4.0, Wikimedia Commons. [80](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg)
+Dwór w Kiełpinie. Fot. VManteuffel, CC BY-SA 4.0, Wikimedia Commons. [82](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg)
 
 ### Jeden nauczyciel
 
-W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. Miał dwadzieścia pięć lat. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. Miał dwadzieścia pięć lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 ### Rok w ogłoszeniach
 
-Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [36](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
+Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [37](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
 
-W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
+W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
-W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [48](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
+W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
 
 ### Zgubiony papier
 
-Dwór miał gorzelnię. W 1892 roku Rakow zgubił świadectwo, które dawało mu ulgę w podatku. Poprosił, żeby mimo to zaliczyć mu tę kwotę. Sprawa trafiła aż do rady wszystkich niemieckich państw, a ta odmówiła. [35](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
+Dwór miał gorzelnię. W 1892 roku Rakow zgubił świadectwo, które dawało mu ulgę w podatku. Poprosił, żeby mimo to zaliczyć mu tę kwotę. Sprawa trafiła aż do rady wszystkich niemieckich państw, a ta odmówiła. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
 
 ### Kto do kogo idzie głosować
 
-Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z Polnicy musieli przychodzić głosować tutaj. W 1894 roku skargę na to odrzucono. [41](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Komisja uznała, że skarżący nie napisali, której partii to zaszkodziło. [41](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Pięć lat później inna komisja przyznała, że skarżono się słusznie. Na przyszłość miało się głosować w większych gminach. [44](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
+Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z Polnicy musieli przychodzić głosować tutaj. W 1894 roku skargę na to odrzucono. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Komisja uznała, że skarżący nie napisali, której partii to zaszkodziło. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Pięć lat później inna komisja przyznała, że skarżono się słusznie. Na przyszłość miało się głosować w większych gminach. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
 ### Ziemia dla ludzi z małym kapitałem
 
-W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [48](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
 ### Lodowiec, fiołek i ryby
 
-Wzgórza koło wsi usypał lodowiec. W 1901 roku opisał je geolog Günther Maas: żwirowe pagórki, kotły i rynny. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) Kilkanaście lat wcześniej botanicy zapisali fiołek torfowy znad tutejszego jeziora. [46](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) A do jeziora wpuszczono w 1890 roku sieję z wylęgarni w Człuchowie. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311)
+Wzgórza koło wsi usypał lodowiec. W 1901 roku opisał je geolog Günther Maas: żwirowe pagórki, kotły i rynny. [48](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) Kilkanaście lat wcześniej botanicy zapisali fiołek torfowy znad tutejszego jeziora. [47](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) A do jeziora wpuszczono w 1890 roku sieję z wylęgarni w Człuchowie. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311)
 
 ### Pociąg w zaspie
 
-1 września 1902 roku ruszyła kolej z Człuchowa w stronę Przechlewa, na początku tylko dla towarów. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W lutym 1903 roku, we wtorek wieczorem, pociąg utknął w śniegu w szczerym polu między Kiełpinem a Człuchowem. Wysłano parowóz na pomoc. Zanim dojechał, sam wypadł z szyn. Podróżnych zabrał w końcu inny pociąg. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
+1 września 1902 roku ruszyła kolej z Człuchowa w stronę Przechlewa, na początku tylko dla towarów. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W lutym 1903 roku, we wtorek wieczorem, pociąg utknął w śniegu w szczerym polu między Kiełpinem a Człuchowem. Wysłano parowóz na pomoc. Zanim dojechał, sam wypadł z szyn. Podróżnych zabrał w końcu inny pociąg. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
 ![Stacja bez pociągów](assets/stacja2025.webp)
 
-Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wikimedia Commons. [81](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
+Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
 
 ### Parafia wraca
 
@@ -180,65 +182,71 @@ Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/pre
 
 ### Gmina na czternaście osób
 
-Dwór i wieś były wciąż osobno. W kalendarzu na 1927 rok gmina Woltersdorf ma czternastu mieszkańców i własnego przewodniczącego. [56](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/) We dworze żyło 236 osób. [57](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) Niedługo potem wszystko połączono, razem z Kiełpinkiem. Połączoną gminą kierował Rakow. [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) W 1939 roku mieszkały tu 322 osoby. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Dwór i wieś były wciąż osobno. W kalendarzu na 1927 rok gmina Woltersdorf ma czternastu mieszkańców i własnego przewodniczącego. [57](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/) We dworze żyło 236 osób. [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) Niedługo potem wszystko połączono, razem z Kiełpinkiem. Połączoną gminą kierował Rakow. [59](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) W 1939 roku mieszkały tu 322 osoby. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 ### Dwie klasy, dwa wyznania
 
-W 1927 roku do szkoły chodziło 73 dzieci, 41 ewangelickich i 32 katolickich. Uczyły się w dwóch klasach. Jeden nauczyciel był ewangelikiem, drugi katolikiem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
+W 1927 roku do szkoły chodziło 73 dzieci, 41 ewangelickich i 32 katolickich. Uczyły się w dwóch klasach. Jeden nauczyciel był ewangelikiem, drugi katolikiem. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
 ### Kąt dla myszy
 
-W sylwestra gospodarz sypał w kąt domu, stodoły albo obory kilka garści owsa lub grochu. Dla myszy. Wtedy miały zostawić resztę w spokoju. Bydło dostawało kawałek chleba. W 1932 roku zapisano, że robi się tak nadal, w Kiełpinie i trzech pobliskich wsiach. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
+W sylwestra gospodarz sypał w kąt domu, stodoły albo obory kilka garści owsa lub grochu. Dla myszy. Wtedy miały zostawić resztę w spokoju. Bydło dostawało kawałek chleba. W 1932 roku zapisano, że robi się tak nadal, w Kiełpinie i trzech pobliskich wsiach. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
 
-Kto chorował, mógł posłać po Johannę Bünger z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Znała zaklęcia i wzywano ją także tutaj. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+Kto chorował, mógł posłać po Johannę Bünger z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Znała zaklęcia i wzywano ją także tutaj. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
 
 ### Jezioro znika
 
-Na mapie z 1940 roku jezioro świętego Andrzeja nazywa się Dorf-See, wiejskie jezioro. Całe pokryte jest znakami bagna. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Na mapie z 1940 roku jezioro świętego Andrzeja nazywa się Dorf-See, wiejskie jezioro. Całe pokryte jest znakami bagna. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Luty 1945
 
-26 lutego 1945 roku Kiełpin zajęła radziecka 19. Armia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+26 lutego 1945 roku Kiełpin zajęła radziecka 19. Armia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · Serce wraca do dzwonu
 
 ### Pierwsza gmina
 
-Tuż po wojnie Kiełpin, zapisywany wtedy jako Kiełpino, był przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [62](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+Tuż po wojnie Kiełpin, zapisywany wtedy jako Kiełpino, był przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [63](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Dziesięć hektarów żyta
 
-Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W sierpniu 1968 roku nad jeziorem w Człuchowie stał obóz młodzieży. Jego uczestnicy ustawili w stygi, czyli kopki, ponad dziesięć hektarów żyta z PGR w Kiełpinie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670)
+Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W sierpniu 1968 roku nad jeziorem w Człuchowie stał obóz młodzieży. Jego uczestnicy ustawili w stygi, czyli kopki, ponad dziesięć hektarów żyta z PGR w Kiełpinie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670)
 
 ### „Traktor to jednak nie koń”
 
-W maju 1969 roku gazeta opisała tutejszego traktorzystę. Po pracy został na zabawie w Polnicy. Wracał o wpół do szóstej rano. Gazeta zauważyła, że „traktor to jednak nie koń”. Koń potrafi czasem sam zawieźć pijanego woźnicę do domu. „Ursus” rozbił się o drzewo. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+W maju 1969 roku gazeta opisała tutejszego traktorzystę. Po pracy został na zabawie w Polnicy. Wracał o wpół do szóstej rano. Gazeta zauważyła, że „traktor to jednak nie koń”. Koń potrafi czasem sam zawieźć pijanego woźnicę do domu. „Ursus” rozbił się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
 ### Szkoła i przystanek
 
-W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, przystanek PKS, PKP oraz szkoła 4-klasowa na miejscu”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) W sierpniu zajrzała tu gazeta. Rzepak był już zebrany. Pięć kombajnów szykowano do żyta, a na deszcz czekały dwie suszarnie. Dyrektor liczył, że skończą w dwa tygodnie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
+W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, przystanek PKS, PKP oraz szkoła 4-klasowa na miejscu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) W sierpniu zajrzała tu gazeta. Rzepak był już zebrany. Pięć kombajnów szykowano do żyta, a na deszcz czekały dwie suszarnie. Dyrektor liczył, że skończą w dwa tygodnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
-W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+
+### Ogień na Wielkanoc
+
+W Wielką Sobotę 2003 roku spaliło się w Kiełpinie trzydzieści hektarów ugorów. Gasił je śmigłowiec i ponad pięćdziesięciu strażaków. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548)
 
 ### Serce
 
-14 marca 2005 roku ktoś wyłamał kłódkę w dzwonnicy. Wydawało się, że nic nie zginęło. Dopiero dwa tygodnie później ksiądz zapytał, czy nie zginęło serce dzwonu. Nie było go. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+14 marca 2005 roku ktoś wyłamał kłódkę w dzwonnicy. Wydawało się, że nic nie zginęło. Dopiero dwa tygodnie później ksiądz zapytał, czy nie zginęło serce dzwonu. Nie było go. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
-W 2006 roku policja zatrzymała czterech chłopców. Najmłodszy miał dwanaście lat, najstarszy siedemnaście. Ludzie we wsi mówili, że to niemożliwe. Kilka dni później serce leżało pod kościołem. Kto je oddał, nie wiadomo. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Wyceniono je na pięć złotych, tyle co złom. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+W 2006 roku policja zatrzymała czterech chłopców. Najmłodszy miał dwanaście lat, najstarszy siedemnaście. Ludzie we wsi mówili, że to niemożliwe. Kilka dni później serce leżało pod kościołem. Kto je oddał, nie wiadomo. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Wyceniono je na pięć złotych, tyle co złom. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 ### Wojna o śmieci
 
-Pod wsią zbudowano wysypisko dla miasta i gminy. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
+Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
-Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
+Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
 
 ### Coś na drodze
 
-W lipcu 2009 roku pewien człowiek z Człuchowa jechał rowerem na jagody. Pod Kiełpinem, o drugiej po południu, drogę zaszło mu zwierzę. Pomyślał, że koń, potem, że źrebak. Miało beżową sierść i długi, gruby ogon z ciemną pręgą na końcu. „Spojrzeliśmy sobie w oczy”. Potem dało susa w zboże. Skojarzył je z wielkim kotem, o którym było głośno na Śląsku. Myśliwi mu nie uwierzyli. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+W lipcu 2009 roku pewien człowiek z Człuchowa jechał rowerem na jagody. Pod Kiełpinem, o drugiej po południu, drogę zaszło mu zwierzę. Pomyślał, że koń, potem, że źrebak. Miało beżową sierść i długi, gruby ogon z ciemną pręgą na końcu. „Spojrzeliśmy sobie w oczy”. Potem dało susa w zboże. Skojarzył je z wielkim kotem, o którym było głośno na Śląsku. Myśliwi mu nie uwierzyli. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
 ### Trzy belki
 
-W 2021 roku w Kiełpinie mieszkało 376 osób. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi już nie jeżdżą. [81](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [79](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi już nie jeżdżą. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+
+W wykazie zabytków gminy zapisano dawny folwark z lat 1900–1938, park i pałac. Przy pałacu stoi data 1907, ze znakiem zapytania. W Kiełpinku zapisano drugi pałac i starą lodownię. [86](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Kalendarium
 
@@ -254,7 +262,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 I 1429** — List o dwóch braciach z „Walterstorff”. [7](https://archive.org/details/oapen-20.500.12657-47746)
 
-**1566** — Data na dzwonie. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+**1566** — Data na dzwonie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **1570** — Z 60 łanów 34 są puste. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
@@ -274,45 +282,45 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 IX 1867** — Sąd ogłasza licytację majątku barona. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178)
 
-**1870/1871** — Skarga kowala Senskego na Chojnice. [25](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390)
+**1870/1871** — Skarga kowala Senskego na Chojnice. [26](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390)
 
-**1 XII 1871** — Spis: 227 osób, z tego 209 w dobrach. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+**1 XII 1871** — Spis: 227 osób, z tego 209 w dobrach. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-**9 IX 1876** — Licytacja majątku berlińskiej spółki. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
+**9 IX 1876** — Licytacja majątku berlińskiej spółki. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
 
-**1887** — 70 uczniów i jeden nauczyciel. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+**1887** — 70 uczniów i jeden nauczyciel. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
-**26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [35](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
+**26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
 
-**1899** — Komisja przyznaje, że skarżono się słusznie. [44](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
+**1899** — Komisja przyznaje, że skarżono się słusznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
-**VI 1900** — Dwór szuka muzykalnej nauczycielki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
+**VI 1900** — Dwór szuka muzykalnej nauczycielki. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
-**1 IX 1902** — Rusza kolej. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+**1 IX 1902** — Rusza kolej. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
-**II 1903** — Pociąg w zaspie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
+**II 1903** — Pociąg w zaspie. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
 **26 III 1905** — Biskup przywraca parafię. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1927** — 73 dzieci w dwóch klasach. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
+**1927** — 73 dzieci w dwóch klasach. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
-**8 I 1932** — Artykuł o owsie dla myszy. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
+**8 I 1932** — Artykuł o owsie dla myszy. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
 
-**26 II 1945** — Wieś zajmuje radziecka 19. Armia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**26 II 1945** — Wieś zajmuje radziecka 19. Armia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**14 IX 1947** — 27 rodzin polskich i 4 ukraińskie. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 27 rodzin polskich i 4 ukraińskie. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**V 1969** — „Ursus” rozbija się o drzewo. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+**V 1969** — „Ursus” rozbija się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
-**II 1989** — Pogotowie strajkowe. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+**II 1989** — Pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-**14 III 2005** — Włamanie do dzwonnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+**14 III 2005** — Włamanie do dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
-**X 2006** — Gazeta pisze o powrocie serca. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+**X 2006** — Gazeta pisze o powrocie serca. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
-**I 2008** — Koniec sporu o zakład. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
+**I 2008** — Koniec sporu o zakład. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
-**VII 2009** — Spotkanie na drodze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+**VII 2009** — Spotkanie na drodze. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
 **2021** — Spis: 376 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie)
 
@@ -326,17 +334,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1823 | 118 | Dobra Woltersdorf. [14](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=191) |
 | 1847 | 145 | 18 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=834) |
-| 1867 | 242 | Dwór 112, wieś 130. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 227 | Dwór 209, wieś 18. Zapewne inaczej podzielono mieszkańców. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1885 | 224 | Dwór 201, wieś 23. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
-| 1895 | 228 | Dwór 199, wieś 29. [45](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 250 | Dwór 219, wieś 31. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
-| 1910 | 198 | Dwór 176, wieś 22. [53](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 250 | Bez Kiełpinka: wieś 14, dwór 236. Z Kiełpinkiem 424. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [57](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) |
-| 1933 | 316 | Gmina połączona z Kiełpinkiem. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 322 | Gmina połączona z Kiełpinkiem. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1867 | 242 | Dwór 112, wieś 130. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 227 | Dwór 209, wieś 18. Zapewne inaczej podzielono mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 224 | Dwór 201, wieś 23. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
+| 1895 | 228 | Dwór 199, wieś 29. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 250 | Dwór 219, wieś 31. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 198 | Dwór 176, wieś 22. [54](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 250 | Bez Kiełpinka: wieś 14, dwór 236. Z Kiełpinkiem 424. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [59](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) |
+| 1933 | 316 | Gmina połączona z Kiełpinkiem. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 322 | Gmina połączona z Kiełpinkiem. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 395 | Wieś. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
-| 2021 | 376 | Wieś. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
+| 2021 | 376 | Spis powszechny. Najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
+| 2025 | 242 | Sam Kiełpin. Kiełpinek osobno: 168. Zameldowani na stałe, dane gminy. [87](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -382,9 +391,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Wsi o nazwie Woltersdorf i Kiełpin było wiele. Szukaj zestawu *Woltersdorf, Kreis Schlochau*. W starych dokumentach jest też *Waltersdorff* i *Colpin*. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-Od 1874 roku wieś miała własny urząd stanu cywilnego, wspólny z Kiełpinkiem (Hasseln). [27](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1910 roku ewangelicy należeli do Człuchowa, a katolicy do parafii w Kiełpinie. [53](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Przed 1905 rokiem katolicy należeli do Przechlewa. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Od 1874 roku wieś miała własny urząd stanu cywilnego, wspólny z Kiełpinkiem (Hasseln). [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1910 roku ewangelicy należeli do Człuchowa, a katolicy do parafii w Kiełpinie. [54](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Przed 1905 rokiem katolicy należeli do Przechlewa. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [85](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -396,7 +405,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Kiełpinem. Możesz przeł
 
 ### Kiełpin (Woltersdorf)
 
-Dwór przy stacji, wieś na południe od niego. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Dwór przy stacji, wieś na południe od niego. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Kiełpinek (Hasseln)
 
@@ -404,7 +413,7 @@ Sąsiednie dobra. Często miały tego samego właściciela. [17](https://www.dig
 
 ### Polnica (Pollnitz)
 
-Większa od Kiełpina, a jednak chodziła tu głosować. [44](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
+Większa od Kiełpina, a jednak chodziła tu głosować. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
 ### Czarnoszyce (Bergelau)
 
@@ -412,19 +421,19 @@ W 1570 roku w parafii Kiełpin. [8](https://archive.org/details/jbc.bj.uj.edu
 
 ### Zielony Dwór (Elsenhof)
 
-Folwark, który dostał nazwę 23 stycznia 1866 roku. [21](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36) [64](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Folwark, który dostał nazwę 23 stycznia 1866 roku. [21](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36) [65](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Ottoshof (Ottoshof)
 
-W sierpniu 1895 roku między Ottoshof a Kiełpinem jegrzy mieli strzelać ostrą amunicją. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589)
+W sierpniu 1895 roku między Ottoshof a Kiełpinem jegrzy mieli strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589)
 
 ### Rychnowy (Richnau)
 
-Tu też sypano w sylwestra owies dla myszy. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
+Tu też sypano w sylwestra owies dla myszy. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
 
 ### Człuchów (Schlochau)
 
-Tu w lutym 1903 roku pociąg ratunkowy przywiózł podróżnych z zaspy. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
+Tu w lutym 1903 roku pociąg ratunkowy przywiózł podróżnych z zaspy. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
 **Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -434,27 +443,27 @@ Mapa z 1940 roku. Zaczynamy na stacji, idziemy przez wieś, obchodzimy jezioro
 
 ### Stacja (Bahnhof)
 
-Kolej jeździła od 1902 roku. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Ceglany budynek stoi do dziś. [81](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
+Kolej jeździła od 1902 roku. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Ceglany budynek stoi do dziś. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
 
 ### Dwór (Gut)
 
-Budynki dworu tuż przy torach, obok park. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Budynki dworu tuż przy torach, obok park. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Kościół świętego Andrzeja (Kirche)
 
-Z 1788 roku, z drewnianą dzwonnicą. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [79](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+Z 1788 roku, z drewnianą dzwonnicą. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
 ### Wieś (Dorf)
 
-Kilka gospodarstw przy drodze. W 1927 roku gmina miała czternastu mieszkańców. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [56](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/)
+Kilka gospodarstw przy drodze. W 1927 roku gmina miała czternastu mieszkańców. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [57](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/)
 
 ### Droga do Rychnów (Weg nach Richnau)
 
-Omija jezioro od południa. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Tutejsze wzgórza usypał lodowiec. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up)
+Omija jezioro od południa. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Tutejsze wzgórza usypał lodowiec. [48](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up)
 
 ### Jezioro (Dorf-See)
 
-Najpewniej dawne Culpin, dar dla świętego Andrzeja. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1940 roku na mapie całe w znakach bagna. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Najpewniej dawne Culpin, dar dla świętego Andrzeja. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1940 roku na mapie całe w znakach bagna. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Stary Woltersdorf (Johannisthal)
 
@@ -462,17 +471,17 @@ Na mapie z około 1800 roku „Alt Woltersdorf”. Czy to pierwsze miejsce wsi
 
 ### Zielony Dwór (Elsenhof)
 
-W 1895 roku Rakow chciał go podzielić na małe gospodarstwa, „z małym kapitałem”. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up)
+W 1895 roku Rakow chciał go podzielić na małe gospodarstwa, „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up)
 
 ## Woltersdorf im Kreis Schlochau
 
 Kiełpin, bis 1945 Woltersdorf, liegt nördlich von Schlochau. Am 13. Juli 1355 gab der Komtur Heinrich de Thaba dem Schulzen Heinrich Steynberg 60 Hufen und schenkte den See Culpin der Kirche des heiligen Andreas. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Vom See kommt vermutlich der polnische Name. Seit 1380 gehörte das Dorf der Familie von Güntersberg. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 heißt es „Colpin alias Wolterszdorff“, mehr als die Hälfte der Hufen lag wüst. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-Anton von dem Borne, 1729 hier geboren, verkaufte das Gut wegen Schulden und musste in Dienst gehen. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) Der Tambour Johann Friedrich Balkau fiel 1866 bei Sadowa. [22](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153) Seit etwa 1888 gehörte das Gut der Familie Rakow. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) Im Februar 1903 blieb der Zug zwischen Woltersdorf und Schlochau im Schnee stecken. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
+Anton von dem Borne, 1729 hier geboren, verkaufte das Gut wegen Schulden und musste in Dienst gehen. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) Der Tambour Johann Friedrich Balkau fiel 1866 bei Sadowa. [22](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153) Seit etwa 1888 gehörte das Gut der Familie Rakow. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) Im Februar 1903 blieb der Zug zwischen Woltersdorf und Schlochau im Schnee stecken. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
-Einwohner von Dorf und Gut: 227 im Jahr 1871, 198 im Jahr 1910, 322 im Jahr 1939 mit Hasseln. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [53](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner von Dorf und Gut: 227 im Jahr 1871, 198 im Jahr 1910, 322 im Jahr 1939 mit Hasseln. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [54](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: eigenes Standesamt seit 1874, evangelische Pfarrei Schlochau, katholische Pfarrei Woltersdorf, vor 1905 Prechlau. [27](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) [53](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Zur Familienforschung: eigenes Standesamt seit 1874, evangelische Pfarrei Schlochau, katholische Pfarrei Woltersdorf, vor 1905 Prechlau. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) [54](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## Źródła i opracowania
 
@@ -550,182 +559,194 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 24. [Königlich Preußischer Staats-Anzeiger, XI 1868](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700) · DE  
    S. 4576: ponowna licytacja gospodarstwa nr 5 małżonków Hammerów, termin 24 V 1869; wezwanie do baronowej Clary v. Hoevell. — Odczyt ze skanu · XII 2026
 
-25. [Sejm pruski, wykaz petycji, sesja 1870/1871](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390) · DE  
+25. [„Danziger Zeitung” nr 5972 z 18 III 1870](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604394/page/n1/mode/1up) · DE  
+   Ogłoszenie dominium Woltersdorf: na sprzedaż 30 tłustych wołów i 150 tłustych skopów; podpisany zarządca E. Semler. — Odczyt ze skanu · XII 2026
+
+26. [Sejm pruski, wykaz petycji, sesja 1870/1871](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390) · DE  
    Nr II.1439: kowal Joseph Senske z Woltersdorfu skarży się na odmowę zgody na budowę domu w Chojnicach. — Odczyt ze skanu · XII 2026
 
-26. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+27. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    Gmina nr 97 i dwór nr 175 (s. 490–491): domy, osoby, wyznania, umiejętność czytania; ludność z 1867 r. — Odczyt ze skanu · XII 2026
 
-27. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
+28. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
    Urząd stanu cywilnego nr 18 Woltersdorf: zarządca Semmler, zastępca Löscher z Hasseln. — Odczyt ze skanu · XII 2026
 
-28. [„Danziger Zeitung” nr 9781 z 14 VI 1876](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) · DE  
+29. [„Danziger Zeitung” nr 9781 z 14 VI 1876](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) · DE  
    Człuchów, 7 VI 1876: przymusowa sprzedaż dóbr z masy upadłości spółki „Jos. Jaques” z Berlina, 9 IX 1876 na miejscu w Woltersdorfie; 1243 ha 95 a 80 m². — Odczyt ze skanu · XII 2026
 
-29. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 27 XII 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) · DE  
+30. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 27 XII 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) · DE  
    Franz Preußler, właściciel dóbr, urzędnikiem stanu cywilnego zamiast zarządcy Semlera; Królewiec, 14 XII 1876. — Odczyt ze skanu · XII 2026
 
-30. [„Danziger Zeitung” nr 10269 z 29 III 1877](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up) · DE  
+31. [„Danziger Zeitung” nr 10269 z 29 III 1877](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up) · DE  
    Ogłoszenie: F. Preussler z Woltersdorfu szuka w Człuchowie dzierżawcy mleka od około 80 krów, wymagana kaucja. — Odczyt ze skanu · XII 2026
 
-31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
+32. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
    S. 162–165: gmina nr 83 – 23 osoby, dwór nr 138 – 201 osób, w tym Elsenhof 14 i Johannisthal 13. — Odczyt ze skanu · XII 2026
 
-32. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) · DE  
+33. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) · DE  
    S. 126, nr 48: jednoklasowa szkoła ewangelicka, 70 uczniów, nauczyciel Emil Rößler; patron: radca handlowy Simon z Królewca. — Odczyt ze skanu · XII 2026
 
-33. [Bericht über den Zustand der Landeskultur in Westpreußen im Jahre 1890, Danzig 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) · DE  
+34. [Bericht über den Zustand der Landeskultur in Westpreußen im Jahre 1890, Danzig 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) · DE  
    Załącznik nr 1, wykaz spółek utrzymujących buhaje, poz. 55: Woltersdorf, prowadzący Rakow, większy właściciel, siedziba Schlochau, rok 1888, 300 marek. — Tekst rozpoznany maszynowo · XII 2026
 
-34. [Mitteilungen des Westpreußischen Fischerei-Vereins, t. 3, roczniki 1890 i 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311) · DE  
+35. [Mitteilungen des Westpreußischen Fischerei-Vereins, t. 3, roczniki 1890 i 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311) · DE  
    Wykaz wylęgarni: 12 000 sztuk narybku siei („Madümaränen”) do jezior Woltersdorf i Człuchów, 1876 mieszańców łososia do jezior w Krummensee i Woltersdorfie. Sezon 1889/90. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Protokolle über die Verhandlungen des Bundesraths, 1892](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483) · DE  
+36. [Protokolle über die Verhandlungen des Bundesraths, 1892](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483) · DE  
    § 762: prośba gorzelnika Rakowa o zaliczenie zgubionego świadectwa podatkowego odrzucona. — Odczyt ze skanu · XII 2026
 
-36. [„Danziger Neueste Nachrichten” nr 292, XII 1897](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up) · DE  
+37. [„Danziger Neueste Nachrichten” nr 292, XII 1897](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up) · DE  
    Polowanie w Woltersdorfie: 40 zajęcy i kozioł. — Odczyt ze skanu · XII 2026
 
-37. [„Der Gesellige” nr 214 z 12 IX 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) · DE  
+38. [„Der Gesellige” nr 214 z 12 IX 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) · DE  
    Dominium Woltersdorf szuka na 15 września przedsiębiorcy z 40–50 ludźmi do wykopków. — Odczyt ze skanu · XII 2026
 
-38. [„Der Gesellige” nr 63 z 16 III 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) · DE  
+39. [„Der Gesellige” nr 63 z 16 III 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) · DE  
    Dominium Woltersdorf szuka od 1 kwietnia strycharza do pieca polowego, żonatego ogrodnika i karmiciela świń. — Odczyt ze skanu · XII 2026
 
-39. [„Der Gesellige” nr 78 z 3 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) · DE  
+40. [„Der Gesellige” nr 78 z 3 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) · DE  
    Dominium Woltersdorf szuka mistrza torfowego z ludźmi do około półtora miliona sztuk torfu. — Odczyt ze skanu · XII 2026
 
-40. [„Der Gesellige” nr 137 z 15 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up) · DE  
+41. [„Der Gesellige” nr 137 z 15 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up) · DE  
    Ogłoszenie pani Rakow z Woltersdorfu: szuka muzykalnej nauczycielki domowej dla dwóch dziewczynek, 7 i 11 lat, za 400 marek. — Odczyt ze skanu · XII 2026
 
-41. [Haus der Abgeordneten (pruska Izba Deputowanych), Aktenstück nr 65, 1894, sprawozdanie komisji wyborczej](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+42. [Haus der Abgeordneten (pruska Izba Deputowanych), Aktenstück nr 65, 1894, sprawozdanie komisji wyborczej](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
    S. 1475: okręg wyborczy Woltersdorf, 224 mieszkańców (156 ew., 68 kat.); zarzut, że głosować należało w Polnicy, uznany za bezzasadny. — Odczyt ze skanu · XII 2026
 
-42. [„Der Gesellige” nr 119 z 22 V 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) · DE  
+43. [„Der Gesellige” nr 119 z 22 V 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) · DE  
    Ogłoszenie A. Rakowa: folwark Elsenhof, 1800 morgów, do podziału na gospodarstwa rentowe od 20 do 300 morgów. — Odczyt ze skanu · XII 2026
 
-43. [„Thorner Presse” nr 189, VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) · DE  
+44. [„Thorner Presse” nr 189, VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) · DE  
    Batalion jegrów nr 2, 12–16 sierpnia: ostre strzelanie między Ottoshof, Woltersdorf, Pollnitz, Bergelau a lasem miejskim Chojnic. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Haus der Abgeordneten (pruska Izba Deputowanych), Aktenstück nr 114, 1899, protest wyborczy](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
+45. [Haus der Abgeordneten (pruska Izba Deputowanych), Aktenstück nr 114, 1899, protest wyborczy](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
    S. 2276. Komisja uznaje zarzut za słuszny: Königlich Pollnitz (935 mieszkańców) przydzielono do Woltersdorfu. Ciąg dalszy na s. 2277 (page=17). — Odczyt ze skanu · XII 2026
 
-45. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+46. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–163: gmina nr 83 – 29 osób, dwór nr 138 – 199 osób. — Odczyt ze skanu · XII 2026
 
-46. [„Zur Flora von Conitz”, program gimnazjum w Chojnicach, 1889](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) · DE  
+47. [„Zur Flora von Conitz”, program gimnazjum w Chojnicach, 1889](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) · DE  
    S. 18: Viola epipsila, „Torf-Veilchen”, nad jeziorem torfowym („Torfsee”) w Woltersdorfie. — Odczyt ze skanu · XII 2026
 
-47. [G. Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten, Jahrbuch der Königlich Preußischen Geologischen Landesanstalt, t. 21, 1900 (druk 1901)](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) · DE  
+48. [G. Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten, Jahrbuch der Königlich Preußischen Geologischen Landesanstalt, t. 21, 1900 (druk 1901)](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) · DE  
    S. 111–112: morena czołowa między Rychnowami a Woltersdorfem i dalej przez Ottoshof do Bergelau; profil studni w Hasseln, 61 m. — Odczyt ze skanu · XII 2026
 
-48. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) · DE  
+49. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) · DE  
    S. 148–149: Woltersdorf z Elsenhof i Johannisthal, 1215 ha, podział gruntów, inwentarz, gorzelnia parowa; właścicielka „Witwe Rackow”. — Odczyt ze skanu · XII 2026
 
-49. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
+50. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
    Od 1 IX 1902 otwarty odcinek Schlochau–Zechlau. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [„Thorner Ostdeutsche Zeitung” nr 43 z 20 II 1903](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up) · DE  
+51. [„Thorner Ostdeutsche Zeitung” nr 43 z 20 II 1903](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up) · DE  
    Strona 2 (obraz n1), Człuchów, 18 II: pociąg utknął w zaspach między Woltersdorfem a Człuchowem, parowóz ratunkowy się wykoleił. — Odczyt ze skanu · XII 2026
 
-51. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+52. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    S. 114–117: gmina nr 86 – 31 osób, dwór nr 140 – 219 osób, języki i wyznania; parafia katolicka „Pollnitz-Woltersdorf”. — Odczyt ze skanu · XII 2026
 
-52. [„Thorner Zeitung”, 29 VI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up) · DE  
+53. [„Thorner Zeitung”, 29 VI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up) · DE  
    Człuchów, 26 VI: w nocy spłonął na dobrach Woltersdorf dom robotników dniówkowych ze stajnią. — Odczyt ze skanu · XII 2026
 
-53. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+54. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–57: gmina nr 86 – 22 osoby, dwór nr 140 – 176 osób; języki, wyznania, urzędy, parafie. — Odczyt ze skanu · XII 2026
 
-54. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) · DE  
+55. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) · DE  
    S. 79, nr 457: szkoła ewangelicka, dwie klasy, 73 dzieci, dwoje nauczycieli. — Odczyt ze skanu · XII 2026
 
-55. [B. Giersche, Uraltes, germanisches Volksgut in der Grenzmark, „Ostland-Kultur”, dodatek do „Ostland” nr 4, 23 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) · DE  
+56. [B. Giersche, Uraltes, germanisches Volksgut in der Grenzmark, „Ostland-Kultur”, dodatek do „Ostland” nr 4, 23 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) · DE  
    Johanna Bünger z Niesewanz, „weise Frau”, wzywana także do Woltersdorfu. — Odczyt ze skanu · XII 2026
 
-56. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/) · DE  
+57. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/142/) · DE  
    Obraz 142, nr 63: gmina Woltersdorf, 14 mieszkańców, przewodniczący Kranz, okręg urzędowy Pollnitz, własny urząd stanu cywilnego i związek szkolny. — Odczyt ze skanu · XII 2026
 
-57. [Heimat- und Kreiskalender für den Kreis Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
+58. [Heimat- und Kreiskalender für den Kreis Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
    Obraz 165, nr 52: okręg dworski Woltersdorf, 236 mieszkańców, naczelnik Rakow. Obraz 164, nr 23: Hasseln, 174 mieszkańców, Lenz. — Odczyt ze skanu · XII 2026
 
-58. [Heimat- und Kreiskalender für den Kreis Schlochau 26, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) · DE  
+59. [Heimat- und Kreiskalender für den Kreis Schlochau 26, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) · DE  
    Obraz 143, nr 71: 424 mieszkańców, przewodniczący gminy Rakow, naczelnik okręgu Johann Sawatzki I z Pollnitz. — Odczyt ze skanu · XII 2026
 
-59. [B. Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland”, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up) · DE  
+60. [B. Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland”, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up) · DE  
    S. 1–2 dodatku (obrazy n6–n7): zwyczaje sylwestrowe z Niesewanz, Jenznick, Richnau i Woltersdorfu, ziarno dla myszy i chleb dla bydła. — Odczyt ze skanu · XII 2026
 
-60. [Topographische Karte 1:25 000, ark. 2270 Pollnitz, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+61. [Topographische Karte 1:25 000, ark. 2270 Pollnitz, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
    Woltersdorf z dworem, parkiem i stacją, „Dorf-See”, Elsenhof, Johannistal, Ottoshof, dwór Hasseln. — Odczyt ze skanu · XII 2026
 
-61. [„Głos Słupski”/„Głos Koszaliński” nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+62. [„Głos Słupski”/„Głos Koszaliński” nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Wspomnienie walk z lutego 1945 r.: Kiełpin zajęty 26 lutego przez 19. Armię. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [S. Żurawski, artykuł o powiecie człuchowskim po 1945 r., Słupskie Studia Historyczne nr 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+63. [S. Żurawski, artykuł o powiecie człuchowskim po 1945 r., Słupskie Studia Historyczne nr 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
    S. 157 (obraz 158): w pierwszych miesiącach po wojnie Kiełpino wśród 11 gmin powiatu, w czerwcu 1947 r. już nie. — Odczyt ze skanu · XII 2026
 
-63. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+64. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 237 (obraz 241): 14 IX 1947 w Kiełpinie 27 rodzin polskich i 4 ukraińskie (12,9 procent). — Odczyt ze skanu · XII 2026
 
-64. [Szczeciński Dziennik Wojewódzki 1948 nr 13](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+65. [Szczeciński Dziennik Wojewódzki 1948 nr 13](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
    S. 181 (obraz 17): gromada Kiełpino w gminie Człuchów, z majątkami Zielony Dwór (Elsenhof) i Leszczenica (Hasseln). — Odczyt ze skanu · XII 2026
 
-65. [„Głos Słupski”/„Głos Koszaliński” nr 196 z 15 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670) · PL  
+66. [„Głos Słupski”/„Głos Koszaliński” nr 196 z 15 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670) · PL  
    Młodzież z obozu ZMW „zestawiła w stygi ponad 10 ha żyta PGR w Kiełpinie”. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [„Głos Słupski”/„Głos Koszaliński” nr 129 z V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866) · PL  
+67. [„Głos Słupski”/„Głos Koszaliński” nr 129 z V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866) · PL  
    „Niebezpieczni traktorzyści”: ciągnik PGR Kiełpin rozbity o drzewo po zabawie w Polnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [„Głos Słupski”/„Głos Koszaliński” nr 19 z 19 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) · PL  
+68. [„Głos Słupski”/„Głos Koszaliński” nr 19 z 19 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) · PL  
    Ogłoszenie dyrekcji PGR w Kiełpinie: praca od 1 IV 1972, sklep, PKS, PKP i szkoła czteroklasowa na miejscu. Powtórzone w nr. 20 i 24. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [„Głos Słupski”/„Głos Koszaliński” nr 218 z 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
+69. [„Głos Słupski”/„Głos Koszaliński” nr 218 z 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
    Dyrektor Maciejak w delegacji u premiera Piotra Jaroszewicza. W tym samym numerze reportaż ze żniw w PGR Kiełpin. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [„Głos Pomorza” nr 36 z 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
+70. [„Głos Pomorza” nr 36 z 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
    Strajk w Jęcznikach i pogotowie strajkowe w Kiełpinie i Nieżywięciu. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
+71. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 25 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) · PL  
+   Wielkanocny pożar 30 ha ugorów, śmigłowiec i ponad 50 strażaków. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
    „Śmieć importowany”: plan zakładu dla 150 tysięcy mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 1 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) · PL  
+73. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 1 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) · PL  
    „Bez serca”: kradzież serca dzwonu z 1566 r. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+74. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    Historia składowiska budowanego od 1998 do 2000 r. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+75. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
    „Tajemnicze dzieje serca”: serce wróciło pod kościół, czterech chłopców i wątpliwości wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 19 I 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) · PL  
+76. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 19 I 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) · PL  
    „Wysypisko pełne śmieci i kłopotów”: apel komitetu przypomina ponad 1300 podpisów zebranych trzy lata wcześniej. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 4 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478) · PL  
+77. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 4 I 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478) · PL  
    „Kiełpin to już historia”: miasto rezygnuje z zakładu. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 27 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) · PL  
+78. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 27 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) · PL  
    Nowa kanalizacja z Kiełpina i Kiełpinka za mało używana: zapach w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
+79. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
    Rowerzysta jadący na jagody widzi koło Kiełpina „pumę”. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+80. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    Opis parafii w Polnicy z filią św. Andrzeja w Kiełpinie: odpust, remont, wiatrak. — Tekst rozpoznany maszynowo · XII 2026
 
-79. [Kościół św. Andrzeja Apostoła w Kiełpinie, fotografia, 9 IV 2023](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg) · PL  
+81. [Kościół św. Andrzeja Apostoła w Kiełpinie, fotografia, 9 IV 2023](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg) · PL  
    Autor: YazJazz, Wikimedia Commons, CC BY-SA 4.0. Drewniana dzwonnica, bielona nawa podparta belkami, pęknięcie pod oknem. — Sprawdzono ze źródłem · XII 2026
 
-80. [Dwór w Kiełpinie, fotografia, 1 VIII 2009](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg) · PL  
+82. [Dwór w Kiełpinie, fotografia, 1 VIII 2009](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg) · PL  
    Autor: VManteuffel, Wikimedia Commons, CC BY-SA 4.0. Zdjęcie tego samego domu z 26 IV 2014: plik „Gutshaus Woltersdorf.JPG”. — Sprawdzono ze źródłem · XII 2026
 
-81. [Stacja Kiełpin na linii nr 413, fotografia, 15 VI 2025](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) · PL  
+83. [Stacja Kiełpin na linii nr 413, fotografia, 15 VI 2025](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) · PL  
    Autor: Arbvter, Wikimedia Commons, CC BY-SA 4.0. Ceglany budynek stacji, peron i tor. — Sprawdzono ze źródłem · XII 2026
 
-82. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+84. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Woltersdorf: 1925: 250, 1933: 316, 1939: 322. — Sprawdzono ze źródłem · XII 2026
 
-83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+86. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+87. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
