@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro dla świętego Andrzeja
 
-Kiełpin leży na północ od [Człuchowa](https://adamzorib.github.io/czluchow/), przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Kiełpin leży na północ od Człuchowa, przy drodze do [Polnicy](https://adamzorib.github.io/polnica/). Do 1945 roku nazywał się Woltersdorf. Polska nazwa jest równie stara. Wzięła się najpewniej od jeziora Culpin, które leżało tuż przy wsi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Granica przy drodze
 
@@ -162,9 +162,19 @@ Berlińska spółka, która miała Kiełpin, nazywała się Jos. Jaques. [29](ht
 
 W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. Miał dwadzieścia pięć lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
+Siedem lat później uczył tu już Achterberg. 9 lipca 1894 roku nauczyciele z powiatu zjechali się w [Człuchowie](https://adamzorib.github.io/czluchow/). Achterberg poprowadził tam lekcję. Pokazał, jak w szkole z jedną klasą zacząć naukę reguły trzech, czyli jak z ceny trzech metrów policzyć cenę pięciu. Potem żywo o tym dyskutowano. Na koniec był wspólny obiad w bukowym lasku, a człuchowscy nauczyciele śpiewali. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+
 ### Dwa deszczowe dni
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. Do Kiełpina trafił na niepogodę. 8 sierpnia rano padało, a on zbadał jezioro przy wsi. Zapisał turzycę, przy której w sprawozdaniu stoi dopisek „rzadka!”. 10 sierpnia znów padało. Wrócił i obejrzał wiejski staw oraz sześć mniejszych, na południe od niego. [89](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+### Dzierżawca kupuje majątek
+
+W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała.
+
+![„Rittergut Woltersdorf”](assets/u_kupno1888.webp)
+
+Po polsku: dobra rycerskie Woltersdorf, czyli Kiełpin. Cała wiadomość o sprzedaży. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
 
 ### Rok w ogłoszeniach
 
@@ -172,11 +182,19 @@ Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakował
 
 W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
+Naczelnik dworu Rakow, najpewniej właściciel majątku, zmarł przed 11 kwietnia 1901 roku. Tego dnia ogłoszono, kto zajmie jego miejsce w urzędzie stanu cywilnego. Urzędnikiem został inny Rakow, nowy naczelnik dworu, a zastępcą nauczyciel Achterberg. [109](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=183) Czy obaj Rakowowie byli rodziną, ogłoszenie nie mówi.
+
 W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
 
 ### Zgubiony papier
 
 Dwór miał gorzelnię. W 1892 roku Rakow zgubił świadectwo, które dawało mu ulgę w podatku. Poprosił, żeby mimo to zaliczyć mu tę kwotę. Sprawa trafiła aż do rady wszystkich niemieckich państw, a ta odmówiła. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
+
+### Koń dla wojska i ogier
+
+5 czerwca 1893 roku wojsko kupowało konie w Chojnicach. Przyprowadzono ich 24. Komisja wzięła tylko trzy, a wśród nich konia Rakowa z Kiełpina. Płaciła średnio 650 marek za sztukę. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85435073/page/n2) Powiatu gazeta nie podała. W całej prowincji był jednak tylko jeden Woltersdorf, właśnie ten. [108](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=616)
+
+Jesienią 1894 roku oglądano w Człuchowie prywatne ogiery. Trzeba było sprawdzić, które nadają się do krycia obcych klaczy. Wybrano jednego, ogiera Rakowa. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_280_247879/page/n2) Rok później było tak samo. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_266_257586/page/n1)
 
 ### Kto do kogo idzie głosować
 
@@ -184,7 +202,7 @@ Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z 
 
 ### Ziemia dla ludzi z małym kapitałem
 
-W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) Nazwę Elsenhof nadano temu folwarkowi w styczniu 1866 roku. [102](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36)
 
 ### Lodowiec, fiołek i ryby
 
@@ -217,6 +235,10 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1915 roku: Hermann Ziemann, Josef Wolff. Z 1916 roku: Paul Mischke, August Grunau, Georg Stauch. Z 1917 roku: Erhard Achterberg. Z 1918 roku: Hermann Klotz, Otto Lietz. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Georg Stauch z 22. rezerwowego pułku artylerii polowej był ranny na liście z maja 1916 roku. W październiku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Zastępca na czas wojny
+
+W październiku 1915 roku Rakow, właściciel majątku, dał ogłoszenie do gazety w Grudziądzu. Szukał kogoś, kto poprowadzi gorzelnię „als Kriegsvertretung”, czyli w zastępstwie na czas wojny. Miał to być kawaler, który zna się na rzeczy. Drugi pracownik miał pomagać Rakowowi w zarządzaniu. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) Najpewniej dawny zarządca gorzelni poszedł do wojska, ale ogłoszenie tego nie mówi. Nie wiemy też, kim ten Rakow był dla wdowy z 1903 roku.
 
 ## 1918–1945 · Zaklęcia i owies
 
@@ -324,6 +346,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1849** — Michael Daer pisze do parlamentu. [19](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=308)
 
+**23 I 1866** — Folwark dostaje nazwę Elsenhof. [102](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36)
+
 **3 VII 1866** — Dobosz Balkau ginie pod Sadową. [22](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153)
 
 **7 IX 1867** — Sąd ogłasza licytację majątku barona. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178)
@@ -338,11 +362,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 70 uczniów i jeden nauczyciel. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
+**I 1888** — Rakow kupuje majątek za 270 tysięcy marek. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
+
 **26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
+
+**5 VI 1893** — Wojsko kupuje konia od Rakowa. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85435073/page/n2)
+
+**9 VII 1894** — Nauczyciel Achterberg prowadzi lekcję na zjeździe w Człuchowie. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
 
 **1899** — Komisja przyznaje, że skarżono się słusznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
 **VI 1900** — Dwór szuka muzykalnej nauczycielki. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
+
+**11 IV 1901** — Po śmierci Rakowa urząd stanu cywilnego przejmuje inny Rakow. [109](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=183)
 
 **1 IX 1902** — Rusza kolej. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
@@ -351,6 +383,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 III 1905** — Biskup przywraca parafię. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+**26 X 1915** — Dwór szuka zarządcy gorzelni na czas wojny. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
 
 **1927** — 73 dzieci w dwóch klasach. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -841,6 +875,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 43 wpisy z miejscem Woltersdorf, Kreis Schlochau, 36 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Waltersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+102. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36) · DE  
+   S. 38, nr 6: folwark majątku Woltersdorf, Kreis Schlochau, dostaje nazwę Elsenhof. Data: 23 stycznia 1866 — Odczyt ze skanu · XII 2026
+
+103. [„Thorner Presse”, Toruń, nr 20, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) · DE  
+   Wiadomość z Człuchowa z 20 stycznia: Rakow kupuje majątek Woltersdorf „hiesigen Kreises”, czyli w tutejszym powiecie — Odczyt ze skanu · XII 2026
+
+104. [„Danziger Zeitung”, Gdańsk, nr 20160, 6 VI 1893](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85435073/page/n2) · DE  
+   Wiadomość z Chojnic z 5 czerwca: wojsko kupuje konie, jednego od Rakowa z Woltersdorfu — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 160, 12 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2) · DE  
+   Wiadomość z Człuchowa z 9 lipca: powiatowy zjazd nauczycieli i lekcja nauczyciela Achterberga z Woltersdorfu — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 280, 30 XI 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_280_247879/page/n2) · DE  
+   Wiadomość z Człuchowa z 28 listopada: przegląd prywatnych ogierów — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 266, 12 XI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_266_257586/page/n1) · DE  
+   Wiadomość z Człuchowa z 10 listopada: znowu tylko ogier Rakowa („Rackow”) — Odczyt ze skanu · XII 2026
+
+108. [Die Gemeinden und Gutsbezirke der Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=616) · DE  
+   Skorowidz do spisu z 1871 roku: nazwa Woltersdorf tylko pod numerami 97 i 175, oba w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+109. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 17, 24 IV 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=183) · DE  
+   Ogłoszenie z 11 kwietnia 1901 roku o nominacjach w urzędzie stanu cywilnego Woltersdorf, Kreis Schlochau — Odczyt ze skanu · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 251, 26 X 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) · DE  
+   Ogłoszenie: Rakow, Woltersdorf, Kr. Schlochau, szuka zarządcy gorzelni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
