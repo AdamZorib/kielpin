@@ -130,7 +130,7 @@ Trzy fragmenty tej samej szpalty. Dobosz Balkau jest na trzecim miejscu. [22](ht
 
 ### Baron pod młotkiem
 
-We wrześniu 1867 roku sąd ogłosił, że sprzeda majątek barona Paula von Hoevella. Rzeczoznawcy wycenili go na 137 740 talarów, siedemnaście srebrnych groszy i pięć fenigów. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178) W listopadzie 1868 roku sąd szukał baronowej Clary, której należały się pieniądze. Nie wiedział, gdzie mieszka. [24](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700)
+We wrześniu 1867 roku sąd ogłosił, że sprzeda majątek barona Paula von Hoevella. Rzeczoznawcy wycenili go na 137 740 talarów, siedemnaście srebrnych groszy i pięć fenigów. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178) W listopadzie 1868 roku sąd szukał baronowej Clary, której należały się pieniądze. Nie wiedział, gdzie mieszka. [24](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700)
 
 ![Co do feniga](assets/licytacja1867.webp)
 
@@ -209,6 +209,14 @@ Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wiki
 ![Parafia wraca](assets/parafia1905.webp)
 
 Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Woltersdorf w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Waltersdorf. To 36 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Hermann Ziemann, Josef Wolff. Z 1916 roku: Paul Mischke, August Grunau, Georg Stauch. Z 1917 roku: Erhard Achterberg. Z 1918 roku: Hermann Klotz, Otto Lietz. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Georg Stauch z 22. rezerwowego pułku artylerii polowej był ranny na liście z maja 1916 roku. W październiku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Zaklęcia i owies
 
@@ -341,6 +349,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1903** — Pociąg w zaspie. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
 **26 III 1905** — Biskup przywraca parafię. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — 73 dzieci w dwóch klasach. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -596,7 +606,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dobosz Johann Friedrich Balkau z Woltersdorff: „T. Granatschuß durch den Kopf”; 8. Pomorski Pułk Piechoty nr 61, 1. kompania, Sadowa 3 VII 1866. — Odczyt ze skanu · XII 2026
 
 23. [Königlich Preußischer Staats-Anzeiger, 1867](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178) · DE  
-   Licytacja dóbr Woltersdorf nr 7 z folwarkiem Elsenhof barona Paula v. Hoevella, 137 740 talarów, termin 2 IV 1868. — Odczyt ze skanu · XII 2026
+   Licytacja dóbr Woltersdorf nr 7 z folwarkiem Elsenhof barona Paula v. Hoevella, 137 740 talarów, termin 2 IV 1868. — Odczyt ze skanu · XII 2026
 
 24. [Königlich Preußischer Staats-Anzeiger, XI 1868](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700) · DE  
    S. 4576: ponowna licytacja gospodarstwa nr 5 małżonków Hammerów, termin 24 V 1869; wezwanie do baronowej Clary v. Hoevell. — Odczyt ze skanu · XII 2026
@@ -632,7 +642,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Załącznik nr 1, wykaz spółek utrzymujących buhaje, poz. 55: Woltersdorf, prowadzący Rakow, większy właściciel, siedziba Schlochau, rok 1888, 300 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 35. [Mitteilungen des Westpreußischen Fischerei-Vereins, t. 3, roczniki 1890 i 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311) · DE  
-   Wykaz wylęgarni: 12 000 sztuk narybku siei („Madümaränen”) do jezior Woltersdorf i Człuchów, 1876 mieszańców łososia do jezior w Krummensee i Woltersdorfie. Sezon 1889/90. — Tekst rozpoznany maszynowo · XII 2026
+   Wykaz wylęgarni: 12 000 sztuk narybku siei („Madümaränen”) do jezior Woltersdorf i Człuchów, 1876 mieszańców łososia do jezior w Krummensee i Woltersdorfie. Sezon 1889/90. — Tekst rozpoznany maszynowo · XII 2026
 
 36. [Protokolle über die Verhandlungen des Bundesraths, 1892](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483) · DE  
    § 762: prośba gorzelnika Rakowa o zaliczenie zgubionego świadectwa podatkowego odrzucona. — Odczyt ze skanu · XII 2026
@@ -828,6 +838,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
    Wiadomość z Człuchowa z 26 marca: spór o początek nowej kolei — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 43 wpisy z miejscem Woltersdorf, Kreis Schlochau, 36 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Waltersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
