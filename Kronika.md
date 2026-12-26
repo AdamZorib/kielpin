@@ -380,6 +380,8 @@ W Wandzinie, w lesie koło [Pawłówka](https://adamzorib.github.io/pawlowko/)
 
 Ludzie z Kiełpinka opowiadali też, że dyrektor zakładał im foliowe tunele na pomidory i rozdawał króliki do hodowli. Kiedy miał robotę, brał też miejscowych, na budowę albo do sadu. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
+Latem 2003 roku dzieci z Kiełpina i Kiełpinka były w Wandzinie na koloniach. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566) Dzieci z Kiełpinka jeździły tam już wcześniej. Pisze o tym [kronika Pawłówka](https://adamzorib.github.io/pawlowko/#wandzin1992).
+
 ### Wojna o śmieci
 
 Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W październiku 2000 roku gazeta podała, że kosztowało ponad trzy miliony złotych i że gotowa jest jego pierwsza część, trochę większa niż hektar. Miało działać co najmniej czterdzieści lat. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
@@ -521,6 +523,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 2002** — Woda ze stawu zalewa część Kiełpinka. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 **X 2002** — Dzieci dojeżdżają do szkoły w Polnicy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+**VII 2003** — Dzieci z Kiełpina i Kiełpinka na koloniach w Wandzinie. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
 
 **14 III 2005** — Włamanie do dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
@@ -1123,6 +1127,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
    S. 6: sylwetka Donata Kuczewskiego, szefa ośrodka w Wandzinie; mieszkańcy Kiełpinka wspominają darmową zupę. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566) · PL  
+   S. 2: dwadzieścioro pięcioro dzieci na koloniach w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
