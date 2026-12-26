@@ -176,6 +176,10 @@ W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma 
 
 Po polsku: dobra rycerskie Woltersdorf, czyli Kiełpin. Cała wiadomość o sprzedaży. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
 
+### Jedyna krowa
+
+W październiku 1891 roku nauczyciel Achterberg poprosił o pomoc w berlińskiej gazecie. Robotnik z jego gminy stracił jedyną krowę. Kupił ją ledwie kilka miesięcy wcześniej, a rodzina żyła głównie z jej mleka. W domu było siedmioro dzieci i ciężko chora żona. Nauczyciel prosił o każdy dar, choćby o znaczki pocztowe. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8) Czy uzbierał na nową krowę, nie wiemy.
+
 ### Rok w ogłoszeniach
 
 Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [37](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
@@ -228,6 +232,14 @@ Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wiki
 
 Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+### Kobieta na stacji
+
+W kwietniu 1909 roku berlińska gazeta napisała, że stację w Kiełpinie prowadzi kobieta. Jej mąż był zwrotniczym. Utonął, kiedy ratował dziecko. Dlatego kolej oddała agencję na stacji wdowie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10) Jak się nazywała i czy dziecko przeżyło, gazeta nie podała.
+
+![Kobieta na stacji](assets/u_stacja1909.webp)
+
+Wiadomość z Człuchowa w berlińskiej gazecie. Woltersdorf to Kiełpin. Kwiecień 1909 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Woltersdorf w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Waltersdorf. To 36 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
@@ -238,9 +250,23 @@ Georg Stauch z 22. rezerwowego pułku artylerii polowej był ranny na liście z
 
 ### Zastępca na czas wojny
 
-W październiku 1915 roku Rakow, właściciel majątku, dał ogłoszenie do gazety w Grudziądzu. Szukał kogoś, kto poprowadzi gorzelnię „als Kriegsvertretung”, czyli w zastępstwie na czas wojny. Miał to być kawaler, który zna się na rzeczy. Drugi pracownik miał pomagać Rakowowi w zarządzaniu. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) Najpewniej dawny zarządca gorzelni poszedł do wojska, ale ogłoszenie tego nie mówi. Nie wiemy też, kim ten Rakow był dla wdowy z 1903 roku.
+W październiku 1915 roku Rakow, właściciel majątku, dał ogłoszenie do gazety w Grudziądzu. Szukał kogoś, kto poprowadzi gorzelnię „als Kriegsvertretung”, czyli w zastępstwie na czas wojny. Miał to być kawaler, który zna się na rzeczy. Drugi pracownik miał pomagać Rakowowi w zarządzaniu. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) Najpewniej dawny zarządca gorzelni poszedł do wojska, ale ogłoszenie tego nie mówi. Kim był ten Rakow, mówi następny rozdział.
+
+### Olga i Adolf
+
+18 grudnia 1915 roku zmarła Olga Rakow z domu Stendell. Nekrolog podpisało pięcioro jej dzieci. Jest wśród nich Adolf Rakow, właściciel majątku w Kiełpinie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3CQEXLSYIWQNNQ2RCXI2NCGHFK3RZFW?issuepage=4) To najpewniej on szukał w październiku kogoś do gorzelni. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) A Olga to najpewniej wdowa, która miała te dobra w 1903 roku. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+
+Zostawiła jedenaścioro wnuków. Dwie córki mieszkały w Berlinie pod jednym adresem. Dwaj zięciowie mieli majątki w powiecie szczecineckim. Pogrzeb wyznaczono w Kiełpinie na wtorek, 21 grudnia, po południu. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3CQEXLSYIWQNNQ2RCXI2NCGHFK3RZFW?issuepage=4)
+
+### Pług na osiemdziesiąt koni
+
+W sierpniu 1918 roku dwór w Kiełpinie sprzedawał pług z silnikiem o mocy 80 koni. Maszyna była z 1916 roku i działała. W ogłoszeniu zaznaczono, że ma też bieg wsteczny. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KACXKNIU7ILXQUQ4EZLGVSO5VHSZ34IG?issuepage=9) Dlaczego sprzedawano ją już po dwóch latach, nie wiemy.
 
 ## 1918–1945 · Zaklęcia i owies
+
+### Wspólne zakupy
+
+W styczniu 1924 roku urzędowa gazeta podała, kto kieruje spółdzielnią handlową z Człuchowa. Spółdzielnia miała kupować towary hurtem i sprzedawać je po trochu, zbywać plony swoich członków i naprawiać maszyny. W zarządzie było siedmiu ludzi. Wśród nich byli Adolf Rakow z Kiełpina, Werner Ammelt z majątku w Polniczce koło [Polnicy](https://adamzorib.github.io/polnica/), dwaj nauczyciele i poczmistrz. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20)
 
 ### Gmina na czternaście osób
 
@@ -376,6 +402,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1888** — Rakow kupuje majątek za 270 tysięcy marek. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
 
+**X 1891** — Nauczyciel prosi o pomoc dla robotnika, który stracił krowę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8)
+
 **26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
 
 **5 VI 1893** — Wojsko kupuje konia od Rakowa. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85435073/page/n2)
@@ -394,9 +422,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 III 1905** — Biskup przywraca parafię. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+**IV 1909** — Gazeta pisze o kobiecie, która prowadzi stację. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
+
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
 **26 X 1915** — Dwór szuka zarządcy gorzelni na czas wojny. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
+
+**18 XII 1915** — Umiera Olga Rakow, matka właściciela majątku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3CQEXLSYIWQNNQ2RCXI2NCGHFK3RZFW?issuepage=4)
+
+**VIII 1918** — Dwór sprzedaje pług z silnikiem o mocy 80 koni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KACXKNIU7ILXQUQ4EZLGVSO5VHSZ34IG?issuepage=9)
+
+**I 1924** — Adolf Rakow w zarządzie spółdzielni handlowej. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20)
 
 **1927** — 73 dzieci w dwóch klasach. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -941,6 +977,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) · PL  
    Umowa na kanalizację w Kiełpinie i Nieżywięciu. Roboty od czerwca do września, razem 386 osób i ponad 960 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [„Der Reichsbote”, 16 X 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8) · DE  
+   S. 8: prośba nauczyciela Achterberga — Odczyt ze skanu · XII 2026
+
+119. [„National-Zeitung”, 11 IV 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10) · DE  
+   S. 10: wiadomość z Człuchowa z 9 kwietnia — Odczyt ze skanu · XII 2026
+
+120. [„Deutsche Tageszeitung”, 20 XII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3CQEXLSYIWQNNQ2RCXI2NCGHFK3RZFW?issuepage=4) · DE  
+   S. 4: nekrolog Olgi Rakow — Odczyt ze skanu · XII 2026
+
+121. [„Deutsche Tageszeitung”, 13 VIII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KACXKNIU7ILXQUQ4EZLGVSO5VHSZ34IG?issuepage=9) · DE  
+   S. 9: ogłoszenie o sprzedaży pługa motorowego — Odczyt ze skanu · XII 2026
+
+122. [„Deutscher Reichsanzeiger”, 12 I 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20) · DE  
+   S. 20: rejestr spółdzielni, „Grenzmärkische Handelsgenossenschaft” — Odczyt tekstu maszynowego · XII 2026
 
 ## O opracowaniu
 
