@@ -352,9 +352,11 @@ W 2006 roku policja zatrzymała czterech chłopców. Najmłodszy miał dwanaś
 
 ### Wojna o śmieci
 
-Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
+Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W październiku 2000 roku gazeta podała, że kosztowało ponad trzy miliony złotych i że gotowa jest jego pierwsza część, trochę większa niż hektar. Miało działać co najmniej czterdzieści lat. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
 Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) Umowę na kanalizację w samym Kiełpinie gmina podpisała wiosną 2007 roku. Roboty miały się zacząć w czerwcu i skończyć we wrześniu. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
+
+W październiku 2014 roku rekultywacja składowiska w Kiełpinie, czyli naprawa terenu, była na ukończeniu. Wyrównano je, przykryto i odprowadzono gaz. [128](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Było jednym z piętnastu. Więcej o nich pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009).
 
 ### Coś na drodze
 
@@ -481,6 +483,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 2008** — Koniec sporu o zakład. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
 **VII 2009** — Spotkanie na drodze. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+
+**X 2014** — Składowisko jest już przykryte. [128](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf)
 
 **2021** — Spis: 376 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie)
 
@@ -1024,6 +1028,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7X46SAYF6KMSWKUHO76IZXRJFMFEA6X6?issuepage=18) · DE  
    S. 18, rejestr handlowy, 8 II: spółka „Mühlen- und Handelsgesellschaft Schlochau”, wśród kierujących Adolf Rakow z Kiełpina. — Odczyt ze skanu · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 1 i 3: koszt składowiska w Kiełpinie, wielkość pierwszej kwatery i przewidywany czas pracy. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+   Kiełpin: wykaz robót. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
