@@ -54,7 +54,7 @@ W grudniu 1450 roku komtur wiózł do mistrza kartkę ze spisem spraw. Zapisan
 
 ### Więcej niż połowa pusta
 
-W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/). [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i Czarnoszyce. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 ### Dzwon
 
@@ -270,13 +270,21 @@ Na mapie z 1940 roku jezioro świętego Andrzeja nazywa się Dorf-See, wiejski
 
 Tuż po wojnie Kiełpin, zapisywany wtedy jako Kiełpino, był przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [63](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+Od 1954 roku Kiełpin był w [gromadzie](https://adamzorib.github.io/czarne/slownik.html#gromada) [Polnica](https://adamzorib.github.io/polnica/), razem z [Czarnoszycami](https://adamzorib.github.io/czarnoszyce/). [111](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1961 roku gromadę zniesiono. Odtąd wieś należała do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [112](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
+
 ### Dziesięć hektarów żyta
 
-Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W sierpniu 1968 roku nad jeziorem w Człuchowie stał obóz młodzieży. Jego uczestnicy ustawili w stygi, czyli kopki, ponad dziesięć hektarów żyta z PGR w Kiełpinie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670)
+Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W sierpniu 1968 roku nad jeziorem w Człuchowie stał obóz młodzieży. Jego uczestnicy ustawili w stygi, czyli kopki, ponad dziesięć hektarów żyta z PGR w Kiełpinie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670) W tym samym miesiącu gazeta napisała, że PGR w Kiełpinie miał w ostatnim roku gospodarczym prawie milion złotych dochodu. Trzy inne gospodarstwa w powiecie miały ponad milion. Ile było z tego zysku, nie podała. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
 ### „Traktor to jednak nie koń”
 
 W maju 1969 roku gazeta opisała tutejszego traktorzystę. Po pracy został na zabawie w Polnicy. Wracał o wpół do szóstej rano. Gazeta zauważyła, że „traktor to jednak nie koń”. Koń potrafi czasem sam zawieźć pijanego woźnicę do domu. „Ursus” rozbił się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+
+### Za wąskie drzwi
+
+Na początku 1970 roku gazeta pokazała na zdjęciu nowy cielętnik w PGR w Kiełpinie. Miał miejsce dla ponad trzystu cieląt i poddasze na słomę i siano. Gazeta chwaliła tempo budowy, ale przyznała, że brakuje w nim maszyn, które ułatwiają pracę. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
+
+W lutym gazeta opisała fermę jałówek, zbudowaną tu w 1969 roku według typowego projektu. Czy był to ten sam budynek, nie wiemy. Bydło miesiącami udeptywało w nim obornik. Traktor z przyczepą nie mógł po niego wjechać, bo drzwi były za wąskie. Ładowacz się nie mieścił, bo budynek był za niski. Zbity obornik ludzie rwali więc widłami. Dyrektor wyliczył, że potrzeba na to ponad 300 dni w roku. Ładowaczem starczyłoby dwa albo trzy dni. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213)
 
 ### Szkoła i przystanek
 
@@ -285,6 +293,10 @@ W lipcu 1971 roku PGR w Kiełpinie jako pierwszy w powiecie zawiózł do mag
 W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, przystanek PKS, PKP oraz szkoła 4-klasowa na miejscu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) W sierpniu zajrzała tu gazeta. Rzepak był już zebrany. Pięć kombajnów szykowano do żyta, a na deszcz czekały dwie suszarnie. Dyrektor liczył, że skończą w dwa tygodnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
 W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+
+### Lekcje w Polnicy
+
+W 2002 roku dzieci z Kiełpina i Kiełpinka jeździły do szkoły podstawowej w [Polnicy](https://adamzorib.github.io/polnica/). Uczyło się tam 208 uczniów z czterech wsi, a nauczycieli było siedemnastu. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) Szkoły w Kiełpinie najpewniej już nie było. Kiedy ją zamknięto, nie wiemy.
 
 ### Ogień na Wielkanoc
 
@@ -300,7 +312,7 @@ W 2006 roku policja zatrzymała czterech chłopców. Najmłodszy miał dwanaś
 
 Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
-Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
+Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) Umowę na kanalizację w samym Kiełpinie gmina podpisała wiosną 2007 roku. Roboty miały się zacząć w czerwcu i skończyć we wrześniu. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
 
 ### Coś na drodze
 
@@ -394,11 +406,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 27 rodzin polskich i 4 ukraińskie. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**1954** — Kiełpin w gromadzie Polnica. [111](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
 **V 1969** — „Ursus” rozbija się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+
+**II 1970** — Gazeta ogląda nową fermę jałówek. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213)
 
 **VII 1971** — Pierwsze żyto w powiecie. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086)
 
 **II 1989** — Pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+
+**X 2002** — Dzieci dojeżdżają do szkoły w Polnicy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
 **14 III 2005** — Włamanie do dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
@@ -902,6 +920,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [„Der Gesellige”, Grudziądz, nr 251, 26 X 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) · DE  
    Ogłoszenie: Rakow, Woltersdorf, Kr. Schlochau, szuka zarządcy gorzelni — Odczyt ze skanu · XII 2026
+
+111. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 97, § 3 pkt 8: gromada Polnica z dotychczasowych gromad Polnica, Czarnoszyce i Kiełpin z gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   § 2: gromady Polnica i Rychnowy zniesione, z ich obszarów powstaje gromada Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Głos Koszaliński / Głos Słupski, 8 VIII 1968, nr 190 (4920)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664) · PL  
+   Dochody państwowych gospodarstw w powiecie człuchowskim w ostatnim roku gospodarczym. Wyczechy, Krzemieniewo i Kiełpin: prawie milion złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Głos Koszaliński / Głos Słupski, nr 2 (5395), I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153) · PL  
+   Podpis pod zdjęciem nowego cielętnika na ponad 300 cieląt w PGR Kiełpin w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Głos Koszaliński / Głos Słupski, 6 II 1970, nr 37 (5430)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) · PL  
+   Reportaż o pracy w oborach. Ferma jałówek w PGR Kiełpin, zbudowana rok wcześniej, ma za wąskie drzwi. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
+   Do szkoły podstawowej w Polnicy dojeżdżają dzieci z Kiełpina, Kiełpinka i Czarnoszyc. 208 uczniów, 17 nauczycieli. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) · PL  
+   Umowa na kanalizację w Kiełpinie i Nieżywięciu. Roboty od czerwca do września, razem 386 osób i ponad 960 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
