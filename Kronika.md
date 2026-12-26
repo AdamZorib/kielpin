@@ -264,9 +264,25 @@ W sierpniu 1918 roku dwór w Kiełpinie sprzedawał pług z silnikiem o moc
 
 ## 1918–1945 · Zaklęcia i owies
 
+### „Teren niemiecki”
+
+We wrześniu 1920 roku pani E. Rakow, żona właściciela majątku, dała ogłoszenie do berlińskiej gazety. Szukała wykształconej wychowawczyni do dwojga dzieci, ośmioletniego i sześcioletniego. Miała ich uczyć, pilnować po lekcjach i dbać o ich czystość. Praca miała się zacząć 1 października. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4)
+
+![Wychowawczyni do dwojga dzieci](assets/u_opiekunka1920.webp)
+
+Całe ogłoszenie pani Rakow z Kiełpina, berlińska gazeta z 9 września 1920 roku. Ostatnie słowa znaczą „teren niemiecki”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4)
+
+W styczniu tego roku północno-wschodnia część powiatu przypadła Polsce. [123](https://de.wikipedia.org/wiki/Kreis_Schlochau) Kiełpin został w Niemczech, ale w adresie wciąż stały Prusy Zachodnie. Pani Rakow dopisała na końcu dwa słowa: „Deutsches Gebiet”, czyli „teren niemiecki”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4) Najpewniej chciała uspokoić kandydatki. Czy ktoś przyjechał, nie wiemy.
+
 ### Wspólne zakupy
 
 W styczniu 1924 roku urzędowa gazeta podała, kto kieruje spółdzielnią handlową z Człuchowa. Spółdzielnia miała kupować towary hurtem i sprzedawać je po trochu, zbywać plony swoich członków i naprawiać maszyny. W zarządzie było siedmiu ludzi. Wśród nich byli Adolf Rakow z Kiełpina, Werner Ammelt z majątku w Polniczce koło [Polnicy](https://adamzorib.github.io/polnica/), dwaj nauczyciele i poczmistrz. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20)
+
+### Młyn po spółdzielni
+
+2 września 1926 roku sąd ogłosił upadłość spółdzielni handlowej z Człuchowa. Nie mogła już płacić długów. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) To najpewniej ta sama, w której zarządzie był dwa lata wcześniej Rakow. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20) Czy zasiadał tam do końca, nie wiemy.
+
+Spółdzielnia miała młyn zbożowy. Żeby go kupić, założono nową spółkę z kapitałem 50 tysięcy marek. Kierowali nią trzej właściciele ziemscy: Adolf Rakow z Kiełpina, Johann Woytalewicz z [Brzeźna](https://adamzorib.github.io/brzezno/) i Theodor Rahmel z [Ględowa](https://adamzorib.github.io/gledowo/). Do rejestru wpisano ją w lutym 1927 roku. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7X46SAYF6KMSWKUHO76IZXRJFMFEA6X6?issuepage=18) Czy naprawdę kupiła młyn, nie wiemy.
 
 ### Gmina na czternaście osób
 
@@ -432,7 +448,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1918** — Dwór sprzedaje pług z silnikiem o mocy 80 koni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KACXKNIU7ILXQUQ4EZLGVSO5VHSZ34IG?issuepage=9)
 
+**IX 1920** — Pani Rakow szuka wychowawczyni do dwojga dzieci. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4)
+
 **I 1924** — Adolf Rakow w zarządzie spółdzielni handlowej. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20)
+
+**2 IX 1926** — Upadłość spółdzielni handlowej z Człuchowa. Jej młyn chce kupić spółka z Adolfem Rakowem. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7X46SAYF6KMSWKUHO76IZXRJFMFEA6X6?issuepage=18)
 
 **1927** — 73 dzieci w dwóch klasach. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -992,6 +1012,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [„Deutscher Reichsanzeiger”, 12 I 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUPCWVGFXSSZ4QEUKMMQQ6XOGOZCDFRX?issuepage=20) · DE  
    S. 20: rejestr spółdzielni, „Grenzmärkische Handelsgenossenschaft” — Odczyt tekstu maszynowego · XII 2026
+
+123. [Wikipedia niemiecka, hasło „Kreis Schlochau”](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
+   10 stycznia 1920 roku północno-wschodnia część powiatu przypadła Polsce. — Opracowanie wtórne · odczyt XII 2026
+
+124. [Deutsche Tageszeitung, 9 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4) · DE  
+   S. 4, ogłoszenie: pani E. Rakow z Kiełpina szuka wychowawczyni do dwojga dzieci. — Odczyt ze skanu · XII 2026
+
+125. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
+   S. 17: 2 IX 1926 upadłość spółdzielni „Raiffeisen Grenzmärkische Handelsgenossenschaft” w Człuchowie. — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7X46SAYF6KMSWKUHO76IZXRJFMFEA6X6?issuepage=18) · DE  
+   S. 18, rejestr handlowy, 8 II: spółka „Mühlen- und Handelsgesellschaft Schlochau”, wśród kierujących Adolf Rakow z Kiełpina. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
