@@ -62,6 +62,8 @@ Z tego czasu jest dzwon. Ma datę 1566. Być może wisiał najpierw w innym ko
 
 ### Bez księdza
 
+W 1617 roku Kiełpin połączono w jedną parafię z [Polnicą](https://adamzorib.github.io/polnica/) i [Rychnowami](https://adamzorib.github.io/rychnowy/). W 1653 roku do kościoła w Kiełpinie należały też [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/). [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
 Manteufflowie byli luteranami. W 1653 roku kontrola z kurii nie zastała w Kiełpinie księdza, a plebania była ruiną. Parafię dołączono do [Przechlewa](https://adamzorib.github.io/przechlewo/). [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html)
 
 ### Stary pergamin i sieci
@@ -212,6 +214,8 @@ Jesienią 1894 roku oglądano w Człuchowie prywatne ogiery. Trzeba było spra
 
 ### Kto do kogo idzie głosować
 
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Wyborcy z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/) musieli przyjść głosować do Kiełpina, choć bliżej mieli do Polnicy. Ksiądz Welnitz z Przechlewa i inni napisali o tym w skardze. Komisja przyznała, że długa droga utrudnia głosowanie, ale zaproponowała uznać wybór. [137](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
 Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z Polnicy musieli przychodzić głosować tutaj. W 1894 roku skargę na to odrzucono. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Komisja uznała, że skarżący nie napisali, której partii to zaszkodziło. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Pięć lat później inna komisja przyznała, że skarżono się słusznie. Na przyszłość miało się głosować w większych gminach. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
 ### Ziemia dla ludzi z małym kapitałem
@@ -244,11 +248,15 @@ Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/pre
 
 ### Kobieta na stacji
 
-W kwietniu 1909 roku berlińska gazeta napisała, że stację w Kiełpinie prowadzi kobieta. Jej mąż był zwrotniczym. Utonął, kiedy ratował dziecko. Dlatego kolej oddała agencję na stacji wdowie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10) Jak się nazywała i czy dziecko przeżyło, gazeta nie podała.
+W kwietniu 1909 roku berlińska gazeta napisała, że stację w Kiełpinie prowadzi kobieta. Według tej gazety jej mąż był zwrotniczym i utonął, kiedy ratował dziecko. Dlatego kolej oddała agencję na stacji wdowie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
 
 ![Kobieta na stacji](assets/u_stacja1909.webp)
 
 Wiadomość z Człuchowa w berlińskiej gazecie. Woltersdorf to Kiełpin. Kwiecień 1909 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
+
+Więcej napisały gazety w październiku 1911 roku. Kobieta nazywała się Zielke. Jej mąż był na kolei pomocniczym hamulcowym, czyli pilnował hamulców w wagonach. Służył w Łebie. 2 sierpnia 1908 roku w rzece Łebie tonął chłopiec, który się tam kąpał. Zielke go uratował. Kiedy wyszedł na brzeg, serce mu stanęło i umarł na miejscu. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EUDVCASNPQHJ7J37M7TH3SFQG65J72MY?issuepage=7)
+
+Wdowa została z sześciorgiem dzieci. Pomogła jej fundacja Carnegiego, która wspierała ratowników i ich rodziny. Od 1 października 1911 roku płaciła na każde dziecko 60 marek rocznie, aż skończy szesnaście lat. Poprosił o to urząd kolejowy z Chojnic. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EUDVCASNPQHJ7J37M7TH3SFQG65J72MY?issuepage=7)
 
 ### Listy strat
 
@@ -400,6 +408,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Z 60 łanów 34 są puste. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
+**1617** — Jedna parafia dla Kiełpina, Polnicy i Rychnów. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
 **1653** — Brak księdza, plebania w ruinie. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html)
 
 **1738** — Protest przeciw księdzu, który łowi w cudzych wodach. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -436,6 +446,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1888** — Rakow kupuje majątek za 270 tysięcy marek. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
 
+**2 XII 1890** — Wyborcy z Czarnoszyc muszą głosować w Kiełpinie. [137](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
 **X 1891** — Nauczyciel prosi o pomoc dla robotnika, który stracił krowę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8)
 
 **26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
@@ -459,6 +471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 III 1905** — Biskup przywraca parafię. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **IV 1909** — Gazeta pisze o kobiecie, która prowadzi stację. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
+
+**1 X 1911** — Fundacja Carnegiego zaczyna płacić na dzieci kobiety, która prowadzi stację. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EUDVCASNPQHJ7J37M7TH3SFQG65J72MY?issuepage=7)
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
@@ -566,6 +580,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rakow** — właściciele dworu od lat osiemdziesiątych XIX wieku
 
 **Günther Maas** — geolog, 1901 rok
+
+**pani Zielke** — prowadziła stację, wdowa po kolejarzu
 
 **Bruno Giersche** — zapisał zwyczaje i zaklęcia
 
@@ -1073,6 +1089,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+136. [Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
+   S. 155–156: w 1617 roku połączono parafie Richnau, Woltersdorf i Pollnitz. Do Woltersdorf należało w 1653 roku Bergelau, czyli Czarnoszyce. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obraz 899: wyborcy z „Berglau” musieli głosować w Woltersdorf, a nie w bliskim Polnitz. — Odczyt ze skanu · XII 2026
+
+138. [Staatsbürger-Zeitung (Berlin), 27 X 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EUDVCASNPQHJ7J37M7TH3SFQG65J72MY?issuepage=7) · DE  
+   S. 7: „Die Carnegie-Stiftung für Lebensretter”. Pomoc dla wdowy Zielke, agentki kolejowej w Woltersdorf. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
