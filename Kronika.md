@@ -354,6 +354,12 @@ W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, p
 
 W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
+### „Powódź, panie, powódź”
+
+Staw przy drodze z Człuchowa do Polnicy wylewał co roku. Pod koniec stycznia 2002 roku zalał część sąsiedniego Kiełpinka. „Powódź, panie, powódź”, powiedział reporterowi jeden z mieszkańców. Tak źle jeszcze nie było. Przystanek stał w wodzie, więc autobus zatrzymywał się kilkadziesiąt metrów dalej. Garncarz z [Sokola](https://adamzorib.github.io/sokole/) utknął maluchem w kałuży i trzeba było go wyciągać. Dzieci mogły puszczać kaczki na ulicy. „Jest fajnie”, powiedzieli dwaj chłopcy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+
+Zastępca wójta tłumaczył, że rura, którą woda powinna odpływać, jest zniszczona. Gmina przysłała koparkę i zrobiono odpływ. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) Dwa tygodnie później w dwóch domach woda nadal stała w piwnicach. Jedna z gospodyń mówiła, że są dni, kiedy wylewa z mężem po dwieście wiader. Wójt radził nie wylewać, jeśli nie trzeba. Ona usłyszała od niego, że „mogą siąść fundamenty”. „Jak mamy żyć?”, pytała. Rurę można było przeczyścić dopiero wtedy, gdy zrobi się sucho. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
 ### Lekcje w Polnicy
 
 W 2002 roku dzieci z Kiełpina i Kiełpinka jeździły do szkoły podstawowej w [Polnicy](https://adamzorib.github.io/polnica/). Uczyło się tam 208 uczniów z czterech wsi, a nauczycieli było siedemnastu. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) Szkoły w Kiełpinie najpewniej już nie było. Kiedy ją zamknięto, nie wiemy.
@@ -367,6 +373,12 @@ W Wielką Sobotę 2003 roku spaliło się w Kiełpinie trzydzieści hektarów
 14 marca 2005 roku ktoś wyłamał kłódkę w dzwonnicy. Wydawało się, że nic nie zginęło. Dopiero dwa tygodnie później ksiądz zapytał, czy nie zginęło serce dzwonu. Nie było go. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 W 2006 roku policja zatrzymała czterech chłopców. Najmłodszy miał dwanaście lat, najstarszy siedemnaście. Ludzie we wsi mówili, że to niemożliwe. Kilka dni później serce leżało pod kościołem. Kto je oddał, nie wiadomo. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Wyceniono je na pięć złotych, tyle co złom. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+
+### Zupa z czerwonego poloneza
+
+W Wandzinie, w lesie koło [Pawłówka](https://adamzorib.github.io/pawlowko/), działał ośrodek dla bezdomnych, uzależnionych i ludzi z wirusem HIV. Przez kilka zim przysyłał do Kiełpinka darmową zupę. „Wielki gar w bagażniku czerwonego poloneza, chleba do woli”, wspominali mieszkańcy w 2007 roku. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Na początku 2002 roku z obiadów z Wandzina korzystało codziennie prawie sto osób. Wożono je od grudnia. „Niektórym ta zupa musi wystarczyć za śniadanie, obiad i kolację”, mówił dyrektor ośrodka Donat Kuczewski. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+
+Ludzie z Kiełpinka opowiadali też, że dyrektor zakładał im foliowe tunele na pomidory i rozdawał króliki do hodowli. Kiedy miał robotę, brał też miejscowych, na budowę albo do sadu. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
 ### Wojna o śmieci
 
@@ -506,11 +518,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1989** — Pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
+**I 2002** — Woda ze stawu zalewa część Kiełpinka. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+
 **X 2002** — Dzieci dojeżdżają do szkoły w Polnicy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
 **14 III 2005** — Włamanie do dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **X 2006** — Gazeta pisze o powrocie serca. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+
+**III 2007** — Gazeta pisze o darmowej zupie, którą Wandzin przysyłał zimą do Kiełpinka. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
 **I 2008** — Koniec sporu o zakład. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
@@ -1098,6 +1114,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Staatsbürger-Zeitung (Berlin), 27 X 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EUDVCASNPQHJ7J37M7TH3SFQG65J72MY?issuepage=7) · DE  
    S. 7: „Die Carnegie-Stiftung für Lebensretter”. Pomoc dla wdowy Zielke, agentki kolejowej w Woltersdorf. — Odczyt ze skanu · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) · PL  
+   S. 3: „Woda znowu groźna”, zalany Kiełpinek, wypowiedź zastępcy wójta gminy Człuchów. Na tej samej stronie notatka „Obiad dla najuboższych” o posiłkach z Wandzina. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 II 2002, nr 7 (172)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) · PL  
+   S. 1: „200 wiader dziennie”, woda w piwnicach w Kiełpinku, wypowiedź wójta. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+   S. 6: sylwetka Donata Kuczewskiego, szefa ośrodka w Wandzinie; mieszkańcy Kiełpinka wspominają darmową zupę. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
