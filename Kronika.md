@@ -10,7 +10,7 @@ Kiełpin leży na północ od Człuchowa, przy drodze do [Polnicy](https://adamz
 
 Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy pobliskiego Brzeźna dostali pole. Jego granica biegła wzdłuż drogi, „którą chodzi się do Chojnic”, aż do granicy wsi Waltersdorff. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### „Abyśmy nie zapomnieli o duszach”
+### Dokument wsi z 1355 roku
 
 13 lipca 1355 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich de Thaba wydał dokument. Sołtys Henryk Steynberg dostał 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do zasiedlenia. Sześć było jego. Gospodarze mieli płacić z łanu osiem [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury i pracować dla zamku trzy dni w roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -20,7 +20,7 @@ Komtur dopisał, że nie chce zapomnieć o duszach wiernych. Dał księdzu czte
 
 Dokument wsi, dwa fragmenty tej samej strony. Druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### Za licha dla chłopów
+### Cała wieś dla rycerza
 
 Równo dwadzieścia pięć lat później, 13 lipca 1380 roku, wielki mistrz oddał całą wieś rycerzowi. Dostał ją Jakub von Gunttirsberg, z ziemią, jeziorem i prawem do wyboru księdza. Miał za to służyć zbrojnie. Danina była niska, tylko [szefel](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa z zajętego łanu, a do tego co roku funt wosku i jeden fenig. „Bo rola jest tam licha”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -28,15 +28,15 @@ Równo dwadzieścia pięć lat później, 13 lipca 1380 roku, wielki mistrz odd
 
 Wielki mistrz daje całą wieś Jakubowi von Gunttirsberg. Druk z 1921 roku. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W 1401 roku inny wielki mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg. Rola dalej była licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1401 roku inny wielki mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg, najpewniej z tej samej rodziny co Jakub. Rola dalej była licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### List z czterema godzinami
+### List goni wielkiego mistrza
 
 W 1429 roku wielki mistrz chciał, żeby rycerze i miasta w Nowej Marchii złożyli mu hołd. Szło opornie. 22 stycznia tamtejszy urzędnik napisał do mistrza, że nie umie jeszcze wyjaśnić, skąd ten opór. Mogą to zrobić dwaj bracia, Borchard i Eckart von Güntersberg. W Wielkim Poście będą „w Walterstorff koło Człuchowa, w swojej wsi”. Mają tam ważną sprawę, którą długo odkładali. Urzędnik poprosi ich, żeby pojechali do mistrza i wszystko mu opowiedzieli. [7](https://archive.org/details/oapen-20.500.12657-47746)
 
 Mistrz był w drodze, więc list go gonił. Po drodze dopisywano na nim dzień i godzinę. Elbląg, sobota, druga po południu. Bałga, niedziela, dziewiąta rano. Brandenburg nad zalewem, niedziela, druga po południu. Królewiec, niedziela, szósta wieczorem. Waldau za Królewcem, poniedziałek, już bez godziny. [7](https://archive.org/details/oapen-20.500.12657-47746) Jaka to była sprawa w Kiełpinie, list nie mówi.
 
-### Byle nie mnichom
+### Wieś na sprzedaż, ale nie mnichom
 
 Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, nie wiemy. W [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#marcin), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewie podobną daninę nazywano owsem niewieścim. [99](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może chodziło o to samo.
 
@@ -52,13 +52,13 @@ W grudniu 1450 roku komtur wiózł do mistrza kartkę ze spisem spraw. Zapisan
 
 ## 1454–1772 · Ksiądz i cudze ryby
 
+### Dzwon
+
+Dzwon w kiełpińskiej dzwonnicy ma datę 1566. Być może wisiał najpierw w innym kościele. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) W 2005 roku zniknęło jego serce.
+
 ### Więcej niż połowa pusta
 
 W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i Czarnoszyce. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
-
-### Dzwon
-
-Z tego czasu jest dzwon. Ma datę 1566. Być może wisiał najpierw w innym kościele. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Jeszcze o nim opowiemy.
 
 ### Bez księdza
 
@@ -66,7 +66,7 @@ W 1617 roku Kiełpin połączono w jedną parafię z [Polnicą](https://adamz
 
 Manteufflowie byli luteranami. W 1653 roku kontrola z kurii nie zastała w Kiełpinie księdza, a plebania była ruiną. Parafię dołączono do [Przechlewa](https://adamzorib.github.io/przechlewo/). [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html)
 
-### Stary pergamin i sieci
+### Spór o jezioro i ryby
 
 W 1738 roku proboszczem Przechlewa i Kiełpina był ksiądz Jakub Templiński. Sąd przyznał kościołowi jezioro Kiełpin, tak jak stało w krzyżackim dokumencie. Od 1355 roku minęły 383 lata. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -78,7 +78,15 @@ Spór o ryby opisany w książce z 1909 roku. [9](https://polona.pl/preview/
 
 ## 1772–1871 · Dziedzic, dobosz i baron
 
-### Sześćdziesięcioletni Anton
+### Kościół z belek i gliny
+
+Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Potem nazywano je Johannisthal. Leksykon z 1846 roku podaje tam jeden dom i dziesięć osób. [98](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=474) Czy wieś stała najpierw tam, nie wiemy.
+
+![Woltersdorf i stary Woltersdorf](assets/mapa17961802.webp)
+
+Mapa Schröttera. Na północny wschód od wsi leży „Alt Woltersdorf”. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Dziedzic na służbie
 
 Anton von dem Borne urodził się w Kiełpinie w 1729 roku jako syn dziedzica. Był oficerem. Majątek sprzedał, bo miał długi. W 1789 roku opowiedział, co było dalej. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
 
@@ -89,14 +97,6 @@ Jego druga żona Marianna była córką rzemieślnika, który robił sita. Wnios
 ![„Na służbie u panów”](assets/borne1789.webp)
 
 Zeznanie Antona von dem Borne w historii jego rodu. Druk z 1887 roku. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196)
-
-### Kościół z belek i gliny
-
-Dzisiejszy kościół zbudowano w 1788 roku, obok starszej dzwonnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Rok później spisano we wsi szesnaście zamieszkanych domów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=402) Mapa z około 1800 roku pokazuje jeszcze drugie miejsce, na północny wschód: „Alt Woltersdorf”, Stary Woltersdorf. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Potem nazywano je Johannisthal. Leksykon z 1846 roku podaje tam jeden dom i dziesięć osób. [98](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=474) Czy wieś stała najpierw tam, nie wiemy.
-
-![Woltersdorf i stary Woltersdorf](assets/mapa17961802.webp)
-
-Mapa Schröttera. Na północny wschód od wsi leży „Alt Woltersdorf”. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Syn budowniczego
 
@@ -148,33 +148,35 @@ Sąd ogłasza przymusową sprzedaż majątku barona. [23](https://www.digitale-s
 
 W 1867 roku do barona von Hoevella należało też gospodarstwo numer 5. Wyceniono je na 9358 talarów i wyznaczono licytację na 2 kwietnia 1868 roku. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H272VASR2C6EMMS3EL376ZD2EHMXASW4?issuepage=19) W listopadzie tego roku mieli je już Fritz Hammer i jego żona Louise z domu Bertram. Znów szło pod młotek, a wycena była niższa: 7708 talarów, 8 srebrnych groszy i 9 fenigów. Licytację wyznaczono na 24 maja 1869 roku. [24](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700)
 
+### Woły i skopy na sprzedaż
+
+W marcu 1870 roku dwór ogłosił w gdańskiej gazecie, że ma na sprzedaż trzydzieści tłustych wołów i 150 tłustych skopów, czyli kastrowanych baranów. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604394/page/n1/mode/1up)
+
 ### Kowal chce do miasta
 
 Kowal Joseph Senske chciał postawić dom w Chojnicach. Miasto odmówiło. Zimą 1870 na 1871 rok poskarżył się sejmowi w Berlinie. [26](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390) Jak to się skończyło, nie wiemy.
-
-W marcu 1870 roku dwór ogłosił w gdańskiej gazecie, że ma na sprzedaż trzydzieści tłustych wołów i 150 tłustych skopów, czyli kastrowanych baranów. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604394/page/n1/mode/1up)
 
 ## 1871–1918 · Dwór szuka ludzi
 
 ### Prawie wszyscy we dworze
 
-W 1871 roku mieszkało tu 227 osób. Aż 209 z nich w dobrach dworskich, a tylko osiemnaście na własnych gospodarstwach. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Właściciele szybko się zmieniali. Berlińska spółka upadła i w 1876 roku majątek poszedł na licytację, na miejscu we wsi, o trzeciej po południu. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Kupił go Franz Preußler. Kilka miesięcy później szukał w gazecie kogoś, kto odbierze mleko od osiemdziesięciu krów. [30](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up)
+W 1871 roku mieszkało tu 227 osób. Aż 209 z nich w dobrach dworskich, a tylko osiemnaście na własnych gospodarstwach. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ![Dwór przy stacji](assets/dwor2009.webp)
 
 Dwór w Kiełpinie. Fot. VManteuffel, CC BY-SA 4.0, Wikimedia Commons. [82](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Kie%C5%82pin.jpg)
 
-### Bank od rumuńskiej kolei
+### Berliński bank traci majątek
 
-Berlińska spółka, która miała Kiełpin, nazywała się Jos. Jaques. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Najpewniej był to bank, o którym w 1871 roku pisały niemieckie gazety. Miał przechować pieniądze na budowę kolei w Rumunii. Kiedy to sprawdzono, nie było ani gotówki, ani dobrych weksli. Leżały tylko skrypty dłużne przedsiębiorcy Strousberga na dziewięć milionów talarów. Zastawem były czeskie dobra, berlińska targowica i cytadela w Antwerpii. Rumuński rząd poszedł do sądu. [95](https://www.digitale-sammlungen.de/de/view/bsb10943882?page=83)
+W latach siedemdziesiątych XIX wieku Kiełpin należał do berlińskiej spółki Jos. Jaques. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) Najpewniej był to bank, o którym w 1871 roku pisały niemieckie gazety. Miał przechować pieniądze na budowę kolei w Rumunii. Kiedy to sprawdzono, nie było ani gotówki, ani dobrych weksli. Leżały tylko skrypty dłużne przedsiębiorcy Strousberga na dziewięć milionów talarów. Zastawem były czeskie dobra, berlińska targowica i cytadela w Antwerpii. Rumuński rząd poszedł do sądu. [95](https://www.digitale-sammlungen.de/de/view/bsb10943882?page=83)
 
-15 listopada 1875 roku ogłoszono w Berlinie upadłość banku. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269) Dziesięć miesięcy później pod młotek miał pójść majątek w Kiełpinie. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
+15 listopada 1875 roku ogłoszono w Berlinie upadłość banku. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269) Majątek w Kiełpinie miał pójść pod młotek 9 września 1876 roku, na miejscu we wsi, o trzeciej po południu. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up) W grudniu jego właścicielem był już Franz Preußler. [30](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=535) Kilka miesięcy później szukał w gazecie kogoś, kto odbierze mleko od osiemdziesięciu krów. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660957/page/n3/mode/1up)
 
 ### Jeden nauczyciel
 
 W 1887 roku 70 dzieci uczyło się w jednej klasie. Uczył je Emil Rößler. Miał dwadzieścia pięć lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
-Siedem lat później uczył tu już Achterberg. 9 lipca 1894 roku nauczyciele z powiatu zjechali się w [Człuchowie](https://adamzorib.github.io/czluchow/). Achterberg poprowadził tam lekcję. Pokazał, jak w szkole z jedną klasą zacząć naukę reguły trzech, czyli jak z ceny trzech metrów policzyć cenę pięciu. Potem żywo o tym dyskutowano. Na koniec był wspólny obiad w bukowym lasku, a człuchowscy nauczyciele śpiewali. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+Najpóźniej od 1891 roku uczył tu Achterberg. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8) 9 lipca 1894 roku nauczyciele z powiatu zjechali się w [Człuchowie](https://adamzorib.github.io/czluchow/). Achterberg poprowadził tam lekcję. Pokazał, jak w szkole z jedną klasą zacząć naukę reguły trzech, czyli jak z ceny trzech metrów policzyć cenę pięciu. Potem żywo o tym dyskutowano. Na koniec był wspólny obiad w bukowym lasku, a człuchowscy nauczyciele śpiewali. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
 
 ### Dwa deszczowe dni
 
@@ -182,27 +184,23 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Dzierżawca kupuje majątek
 
-W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała. Kupca szukano już w listopadzie 1884 roku. Według ogłoszenia majątek miał około 5000 mórg, parową gorzelnię i mleczarnię. Chciano go sprzedać jak najszybciej. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
+W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała. Kupca szukano już w listopadzie 1884 roku. Według ogłoszenia majątek miał około 5000 mórg, czyli mniej więcej 1250 hektarów, parową gorzelnię i mleczarnię. Chciano go sprzedać jak najszybciej. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
 
 ![„Rittergut Woltersdorf”](assets/u_kupno1888.webp)
 
 Po polsku: dobra rycerskie Woltersdorf, czyli Kiełpin. Cała wiadomość o sprzedaży. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
 
+### Lokal wyborczy w Kiełpinie
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Wyborcy z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/) musieli przyjść głosować do Kiełpina, choć bliżej mieli do Polnicy. Ksiądz Welnitz z Przechlewa i inni napisali o tym w skardze. Komisja przyznała, że długa droga utrudnia głosowanie, ale zaproponowała uznać wybór. [137](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z Polnicy musieli przychodzić głosować tutaj. W 1894 roku skargę na to odrzucono. Komisja uznała, że skarżący nie napisali, której partii to zaszkodziło. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Pięć lat później inna komisja przyznała, że skarżono się słusznie. Na przyszłość miało się głosować w większych gminach. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
+
 ### Jedyna krowa
 
 W październiku 1891 roku nauczyciel Achterberg poprosił o pomoc w berlińskiej gazecie. Robotnik z jego gminy stracił jedyną krowę. Kupił ją ledwie kilka miesięcy wcześniej, a rodzina żyła głównie z jej mleka. W domu było siedmioro dzieci i ciężko chora żona. Nauczyciel prosił o każdy dar, choćby o znaczki pocztowe. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PM6BO3T47GBNSCHZCJPLL5IRUTZPHJH3?issuepage=8) Czy uzbierał na nową krowę, nie wiemy.
 
-### Rok w ogłoszeniach
-
-Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) A w grudniu 1897 roku na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [37](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
-
-W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
-
-Naczelnik dworu Rakow, najpewniej właściciel majątku, zmarł przed 11 kwietnia 1901 roku. Tego dnia ogłoszono, kto zajmie jego miejsce w urzędzie stanu cywilnego. Urzędnikiem został inny Rakow, nowy naczelnik dworu, a zastępcą nauczyciel Achterberg. [109](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=183) Czy obaj Rakowowie byli rodziną, ogłoszenie nie mówi.
-
-W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
-
-### Zgubiony papier
+### Zgubione świadectwo gorzelni
 
 Dwór miał gorzelnię. W 1892 roku Rakow zgubił świadectwo, które dawało mu ulgę w podatku. Poprosił, żeby mimo to zaliczyć mu tę kwotę. Sprawa trafiła aż do rady wszystkich niemieckich państw, a ta odmówiła. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
 
@@ -212,23 +210,31 @@ Dwór miał gorzelnię. W 1892 roku Rakow zgubił świadectwo, które dawało 
 
 Jesienią 1894 roku oglądano w Człuchowie prywatne ogiery. Trzeba było sprawdzić, które nadają się do krycia obcych klaczy. Wybrano jednego, ogiera Rakowa. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_280_247879/page/n2) Rok później było tak samo. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_266_257586/page/n1)
 
-### Kto do kogo idzie głosować
+### Folwark Elsenhof na działki
 
-2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Wyborcy z [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/) musieli przyjść głosować do Kiełpina, choć bliżej mieli do Polnicy. Ksiądz Welnitz z Przechlewa i inni napisali o tym w skardze. Komisja przyznała, że długa droga utrudnia głosowanie, ale zaproponowała uznać wybór. [137](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+Folwark przy Kiełpinie, dzisiejszy Zielony Dwór, [65](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) dostał w styczniu 1866 roku nazwę Elsenhof. [102](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36) W 1895 roku Rakow chciał go podzielić na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) Osiem lat później Elsenhof wciąż należał do dworu. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
-Kiełpin miał 224 mieszkańców, Polnica ponad tysiąc. A jednak to ludzie z Polnicy musieli przychodzić głosować tutaj. W 1894 roku skargę na to odrzucono. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Komisja uznała, że skarżący nie napisali, której partii to zaszkodziło. [42](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) Pięć lat później inna komisja przyznała, że skarżono się słusznie. Na przyszłość miało się głosować w większych gminach. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
+W sierpniu 1895 roku batalion jegrów, czyli strzelców, miał koło wsi strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589)
 
-### Ziemia dla ludzi z małym kapitałem
+### Którędy pójdzie kolej?
 
-W 1895 roku Rakow chciał też podzielić folwark Elsenhof na gospodarstwa od 20 do 300 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga). Zachwalał w gazecie ziemię, las i łąki. Kupić można było „z małym kapitałem”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n6/mode/1up) W tym samym roku, w sierpniu, batalion jegrów miał koło wsi strzelać ostrą amunicją. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_189_158589) Osiem lat później Elsenhof wciąż należał do dworu. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) Nazwę Elsenhof nadano temu folwarkowi w styczniu 1866 roku. [102](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36)
+W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część powiatu. Komisja chciała, żeby tor zaczynał się w [Brzeźnie](https://adamzorib.github.io/brzezno/). Dworzec w Człuchowie leżał jej zdaniem źle, bo wokół są duże jeziora. Mieszkańcy Człuchowa zaprotestowali. Jednym z ich argumentów był Kiełpin: tor z Człuchowa przechodziłby koło tutejszego majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Kiedy w 1902 roku kolej ruszyła, zaczynała się właśnie w Człuchowie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+
+### Kogo szukał dwór
+
+Pod koniec dziewiętnastego wieku majątek miała rodzina Rakow. Czego brakowało we dworze, widać po gazetach. We wrześniu 1899 roku trzeba było czterdziestu, pięćdziesięciu ludzi do kopania ziemniaków. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_214_259459/page/n11/mode/1up) W marcu 1900 roku ceglarza, ogrodnika i kogoś do świń. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_063_260162/page/n10/mode/1up) W kwietniu mistrza torfowego. Miał wydobyć półtora miliona kawałków torfu. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n10/mode/1up) Kilka lat wcześniej, w grudniu 1897 roku, na jednym polowaniu padło tu czterdzieści zajęcy i kozioł. [37](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr292/page/n5/mode/1up)
+
+W czerwcu 1900 roku pani Rakow szukała nauczycielki dla dwóch dziewczynek, siedem i jedenaście lat. Młodej, po egzaminie, ewangeliczki, muzykalnej. Za 400 marek. Trzeba było przysłać fotografię. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_137_260244/page/n10/mode/1up)
 
 ### Lodowiec, fiołek i ryby
 
 Wzgórza koło wsi usypał lodowiec. W 1901 roku opisał je geolog Günther Maas: żwirowe pagórki, kotły i rynny. [48](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) Kilkanaście lat wcześniej botanicy zapisali fiołek torfowy znad tutejszego jeziora. [47](https://polona.pl/preview/39903acc-76d5-47bb-98d6-76280419ae44) A do jeziora wpuszczono w 1890 roku sieję z wylęgarni w Człuchowie. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311)
 
-### Którędy pójdzie kolej?
+### Wdowa we dworze
 
-W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część powiatu. Komisja chciała, żeby tor zaczynał się w [Brzeźnie](https://adamzorib.github.io/brzezno/). Dworzec w Człuchowie leżał jej zdaniem źle, bo wokół są duże jeziora. Mieszkańcy Człuchowa zaprotestowali. Jednym z ich argumentów był Kiełpin: tor z Człuchowa przechodziłby koło tutejszego majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Kiedy w 1902 roku kolej ruszyła, zaczynała się właśnie w Człuchowie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+Naczelnik dworu Rakow, najpewniej właściciel majątku, zmarł przed 11 kwietnia 1901 roku. Tego dnia ogłoszono, kto zajmie jego miejsce w urzędzie stanu cywilnego. Urzędnikiem został inny Rakow, nowy naczelnik dworu, a zastępcą nauczyciel Achterberg. [109](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=183) Czy obaj Rakowowie byli rodziną, ogłoszenie nie mówi.
+
+W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 krów, 342 owce, 86 świń i parową gorzelnię. [49](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) W czerwcu 1906 roku spłonął dom robotników dniówkowych. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592262/page/n1/mode/1up)
 
 ### Pociąg w zaspie
 
@@ -246,7 +252,7 @@ Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wiki
 
 Lista miejscowości nowej parafii. Druk z 1909 roku. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-### Kobieta na stacji
+### Wdowa prowadzi stację
 
 W kwietniu 1909 roku berlińska gazeta napisała, że stację w Kiełpinie prowadzi kobieta. Według tej gazety jej mąż był zwrotniczym i utonął, kiedy ratował dziecko. Dlatego kolej oddała agencję na stacji wdowie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QW5FLLMFBGHNQYSZSV23KFXBVJALM6A?issuepage=10)
 
@@ -268,7 +274,7 @@ Georg Stauch z 22. rezerwowego pułku artylerii polowej był ranny na liście z
 
 ### Zastępca na czas wojny
 
-W październiku 1915 roku Rakow, właściciel majątku, dał ogłoszenie do gazety w Grudziądzu. Szukał kogoś, kto poprowadzi gorzelnię „als Kriegsvertretung”, czyli w zastępstwie na czas wojny. Miał to być kawaler, który zna się na rzeczy. Drugi pracownik miał pomagać Rakowowi w zarządzaniu. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) Najpewniej dawny zarządca gorzelni poszedł do wojska, ale ogłoszenie tego nie mówi. Kim był ten Rakow, mówi następny rozdział.
+W październiku 1915 roku Rakow, właściciel majątku, dał ogłoszenie do gazety w Grudziądzu. Szukał kogoś, kto poprowadzi gorzelnię „als Kriegsvertretung”, czyli w zastępstwie na czas wojny. Miał to być kawaler, który zna się na rzeczy. Drugi pracownik miał pomagać Rakowowi w zarządzaniu. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) Najpewniej dawny zarządca gorzelni poszedł do wojska, ale ogłoszenie tego nie mówi. Ogłoszenie dał najpewniej Adolf Rakow.
 
 ### Olga i Adolf
 
@@ -282,7 +288,7 @@ W sierpniu 1918 roku dwór w Kiełpinie sprzedawał pług z silnikiem o moc
 
 ## 1918–1945 · Zaklęcia i owies
 
-### „Teren niemiecki”
+### Pani Rakow szuka wychowawczyni
 
 We wrześniu 1920 roku pani E. Rakow, żona właściciela majątku, dała ogłoszenie do berlińskiej gazety. Szukała wykształconej wychowawczyni do dwojga dzieci, ośmioletniego i sześcioletniego. Miała ich uczyć, pilnować po lekcjach i dbać o ich czystość. Praca miała się zacząć 1 października. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4)
 
@@ -310,7 +316,7 @@ Dwór i wieś były wciąż osobno. W kalendarzu na 1927 rok gmina Woltersdorf
 
 W 1927 roku do szkoły chodziło 73 dzieci, 41 ewangelickich i 32 katolickich. Uczyły się w dwóch klasach. Jeden nauczyciel był ewangelikiem, drugi katolikiem. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
-### Kąt dla myszy
+### Owies dla myszy i zaklęcia
 
 W sylwestra gospodarz sypał w kąt domu, stodoły albo obory kilka garści owsa lub grochu. Dla myszy. Wtedy miały zostawić resztę w spokoju. Bydło dostawało kawałek chleba. W 1932 roku zapisano, że robi się tak nadal, w Kiełpinie i trzech pobliskich wsiach. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6/mode/1up)
 
@@ -320,19 +326,19 @@ Kto chorował, mógł posłać po Johannę Bünger z [Nieżywięcia](https://ada
 
 Na mapie z 1940 roku jezioro świętego Andrzeja nazywa się Dorf-See, wiejskie jezioro. Całe pokryte jest znakami bagna. [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
-### Luty 1945
+### Wejście wojsk radzieckich
 
 26 lutego 1945 roku Kiełpin zajęła radziecka 19. Armia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · Serce wraca do dzwonu
 
-### Pierwsza gmina
+### Osadnicy, gmina i gromada
 
 Tuż po wojnie Kiełpin, zapisywany wtedy jako Kiełpino, był przez chwilę siedzibą gminy, jednej z jedenastu w powiecie. [63](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) We wrześniu 1947 roku mieszkało tu 27 rodzin polskich i cztery ukraińskie, wysiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 Od 1954 roku Kiełpin był w [gromadzie](https://adamzorib.github.io/czarne/slownik.html#gromada) [Polnica](https://adamzorib.github.io/polnica/), razem z [Czarnoszycami](https://adamzorib.github.io/czarnoszyce/). [111](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1961 roku gromadę zniesiono. Odtąd wieś należała do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [112](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
-### Dziesięć hektarów żyta
+### Obóz młodzieży i PGR
 
 Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W sierpniu 1968 roku nad jeziorem w Człuchowie stał obóz młodzieży. Jego uczestnicy ustawili w stygi, czyli kopki, ponad dziesięć hektarów żyta z PGR w Kiełpinie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68670) W tym samym miesiącu gazeta napisała, że PGR w Kiełpinie miał w ostatnim roku gospodarczym prawie milion złotych dochodu. Trzy inne gospodarstwa w powiecie miały ponad milion. Ile było z tego zysku, nie podała. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
 
@@ -340,21 +346,23 @@ Na ziemi dworu powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pg
 
 W maju 1969 roku gazeta opisała tutejszego traktorzystę. Po pracy został na zabawie w Polnicy. Wracał o wpół do szóstej rano. Gazeta zauważyła, że „traktor to jednak nie koń”. Koń potrafi czasem sam zawieźć pijanego woźnicę do domu. „Ursus” rozbił się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
-### Za wąskie drzwi
+### Nowy cielętnik i ferma jałówek
 
 Na początku 1970 roku gazeta pokazała na zdjęciu nowy cielętnik w PGR w Kiełpinie. Miał miejsce dla ponad trzystu cieląt i poddasze na słomę i siano. Gazeta chwaliła tempo budowy, ale przyznała, że brakuje w nim maszyn, które ułatwiają pracę. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
 W lutym gazeta opisała fermę jałówek, zbudowaną tu w 1969 roku według typowego projektu. Czy był to ten sam budynek, nie wiemy. Bydło miesiącami udeptywało w nim obornik. Traktor z przyczepą nie mógł po niego wjechać, bo drzwi były za wąskie. Ładowacz się nie mieścił, bo budynek był za niski. Zbity obornik ludzie rwali więc widłami. Dyrektor wyliczył, że potrzeba na to ponad 300 dni w roku. Ładowaczem starczyłoby dwa albo trzy dni. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213)
 
-### Szkoła i przystanek
+### PGR szuka ludzi
 
 W lipcu 1971 roku PGR w Kiełpinie jako pierwszy w powiecie zawiózł do magazynu nowe żyto, w poniedziałek sześć ton. Ta sama gazeta pisała, że pracownicy skarżą się na sklep. Często brakowało podstawowych produktów i czegoś zimnego do picia. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086)
 
 W 1972 roku PGR szukał ludzi do krów i do magazynu. Zachęcał: „Sklep, przystanek PKS, PKP oraz szkoła 4-klasowa na miejscu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71429) W sierpniu zajrzała tu gazeta. Rzepak był już zebrany. Pięć kombajnów szykowano do żyta, a na deszcz czekały dwie suszarnie. Dyrektor liczył, że skończą w dwa tygodnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
+### Pogotowie strajkowe
+
 W lutym 1989 roku, po strajku w [Jęcznikach](https://adamzorib.github.io/jeczniki/), zakład w Kiełpinie ogłosił pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-### „Powódź, panie, powódź”
+### Woda zalewa Kiełpinek
 
 Staw przy drodze z Człuchowa do Polnicy wylewał co roku. Pod koniec stycznia 2002 roku zalał część sąsiedniego Kiełpinka. „Powódź, panie, powódź”, powiedział reporterowi jeden z mieszkańców. Tak źle jeszcze nie było. Przystanek stał w wodzie, więc autobus zatrzymywał się kilkadziesiąt metrów dalej. Garncarz z [Sokola](https://adamzorib.github.io/sokole/) utknął maluchem w kałuży i trzeba było go wyciągać. Dzieci mogły puszczać kaczki na ulicy. „Jest fajnie”, powiedzieli dwaj chłopcy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
@@ -368,7 +376,7 @@ W 2002 roku dzieci z Kiełpina i Kiełpinka jeździły do szkoły podstawowe
 
 W Wielką Sobotę 2003 roku spaliło się w Kiełpinie trzydzieści hektarów ugorów. Gasił je śmigłowiec i ponad pięćdziesięciu strażaków. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548)
 
-### Serce
+### Serce dzwonu znika i wraca
 
 14 marca 2005 roku ktoś wyłamał kłódkę w dzwonnicy. Wydawało się, że nic nie zginęło. Dopiero dwa tygodnie później ksiądz zapytał, czy nie zginęło serce dzwonu. Nie było go. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
@@ -386,15 +394,17 @@ Latem 2003 roku dzieci z Kiełpina i Kiełpinka były w Wandzinie na kolonia
 
 Pod wsią zbudowano wysypisko dla miasta i gminy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) W październiku 2000 roku gazeta podała, że kosztowało ponad trzy miliony złotych i że gotowa jest jego pierwsza część, trochę większa niż hektar. Miało działać co najmniej czterdzieści lat. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) W 2004 roku ogłoszono, że ma tu powstać zakład przerabiający śmieci co najmniej 150 tysięcy ludzi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) W kilka dni przeciw podpisało się ponad 1300 mieszkańców Człuchowa. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82036) W styczniu 2008 roku gazeta napisała: „Kiełpin to już historia”. Zakład miał powstać gdzie indziej, w Nowym Dworze. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
-Pół roku później w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) Umowę na kanalizację w samym Kiełpinie gmina podpisała wiosną 2007 roku. Roboty miały się zacząć w czerwcu i skończyć we wrześniu. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
-
 W październiku 2014 roku rekultywacja składowiska w Kiełpinie, czyli naprawa terenu, była na ukończeniu. Wyrównano je, przykryto i odprowadzono gaz. [128](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Było jednym z piętnastu. Więcej o nich pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009).
 
-### Coś na drodze
+### Kanalizacja
+
+Umowę na kanalizację w Kiełpinie gmina podpisała wiosną 2007 roku. Roboty miały się zacząć w czerwcu i skończyć we wrześniu. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) Latem 2008 roku w Człuchowie narzekano na smród z nowej kanalizacji. Sekretarz gminy wyjaśnił, że mieszkańcy Kiełpina i Kiełpinka „wytwarzają za mało ścieków”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
+
+### Dziwne zwierzę na drodze
 
 W lipcu 2009 roku pewien człowiek z Człuchowa jechał rowerem na jagody. Pod Kiełpinem, o drugiej po południu, drogę zaszło mu zwierzę. Pomyślał, że koń, potem, że źrebak. Miało beżową sierść i długi, gruby ogon z ciemną pręgą na końcu. „Spojrzeliśmy sobie w oczy”. Potem dało susa w zboże. Skojarzył je z wielkim kotem, o którym było głośno na Śląsku. Myśliwi mu nie uwierzyli. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
-### Trzy belki
+### Dziś
 
 W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi już nie jeżdżą. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
@@ -452,9 +462,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 XI 1875** — Upada berliński bank Jaques. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269)
 
-**9 IX 1876** — Licytacja majątku berlińskiej spółki. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
-
-**XI 1884** — Majątek na sprzedaż w berlińskiej gazecie. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
+**9 IX 1876** — Termin licytacji majątku berlińskiej spółki. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
 
 **1887** — 70 uczniów i jeden nauczyciel. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
@@ -466,9 +474,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 VI 1892** — Rakow prosi o ulgę mimo zgubionego papieru. [36](https://www.digitale-sammlungen.de/de/view/bsb11503133?page=483)
 
-**5 VI 1893** — Wojsko kupuje konia od Rakowa. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85435073/page/n2)
-
 **9 VII 1894** — Nauczyciel Achterberg prowadzi lekcję na zjeździe w Człuchowie. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n2)
+
+**III 1896** — Spór o to, gdzie ma się zaczynać nowa kolej. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
 **1899** — Komisja przyznaje, że skarżono się słusznie. [45](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16)
 
@@ -490,11 +498,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
-**26 X 1915** — Dwór szuka zarządcy gorzelni na czas wojny. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
-
 **18 XII 1915** — Umiera Olga Rakow, matka właściciela majątku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3CQEXLSYIWQNNQ2RCXI2NCGHFK3RZFW?issuepage=4)
-
-**VIII 1918** — Dwór sprzedaje pług z silnikiem o mocy 80 koni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KACXKNIU7ILXQUQ4EZLGVSO5VHSZ34IG?issuepage=9)
 
 **IX 1920** — Pani Rakow szuka wychowawczyni do dwojga dzieci. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GFHTJZ5D63AVEVQNVLXZ3EAJ7TL3PHQ?issuepage=4)
 
@@ -512,11 +516,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Kiełpin w gromadzie Polnica. [111](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
+**koniec 1961** — Wieś przechodzi do gromady Człuchów. [112](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
+
 **V 1969** — „Ursus” rozbija się o drzewo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
 **II 1970** — Gazeta ogląda nową fermę jałówek. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213)
-
-**VII 1971** — Pierwsze żyto w powiecie. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71086)
 
 **II 1989** — Pogotowie strajkowe. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
@@ -524,13 +528,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 2002** — Dzieci dojeżdżają do szkoły w Polnicy. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
-**VII 2003** — Dzieci z Kiełpina i Kiełpinka na koloniach w Wandzinie. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
-
 **14 III 2005** — Włamanie do dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **X 2006** — Gazeta pisze o powrocie serca. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 **III 2007** — Gazeta pisze o darmowej zupie, którą Wandzin przysyłał zimą do Kiełpinka. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
+**wiosna 2007** — Gmina podpisuje umowę na kanalizację w Kiełpinie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
 
 **I 2008** — Koniec sporu o zakład. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478)
 
