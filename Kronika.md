@@ -262,7 +262,7 @@ Wdowa została z sześciorgiem dzieci. Pomogła jej fundacja Carnegiego, która
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Woltersdorf w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Waltersdorf. To 36 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Hermann Ziemann, Josef Wolff. Z 1916 roku: Paul Mischke, August Grunau, Georg Stauch. Z 1917 roku: Erhard Achterberg. Z 1918 roku: Hermann Klotz, Otto Lietz. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1915 roku: Hermann Ziemann, Josef Wolff. Z 1916 roku: Paul Mischke, August Grunau, Georg Stauch. Z 1917 roku: Erhard Achterberg. Z 1918 roku: Hermann Klotz, Otto Lietz. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Georg Stauch z 22. rezerwowego pułku artylerii polowej był ranny na liście z maja 1916 roku. W październiku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
