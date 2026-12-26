@@ -180,7 +180,7 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Dzierżawca kupuje majątek
 
-W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała.
+W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała. Kupca szukano już w listopadzie 1884 roku. Według ogłoszenia majątek miał około 5000 mórg, parową gorzelnię i mleczarnię. Chciano go sprzedać jak najszybciej. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
 
 ![„Rittergut Woltersdorf”](assets/u_kupno1888.webp)
 
@@ -429,6 +429,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 XI 1875** — Upada berliński bank Jaques. [96](https://www.digitale-sammlungen.de/de/view/bsb11308367?page=269)
 
 **9 IX 1876** — Licytacja majątku berlińskiej spółki. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660293/page/n2/mode/1up)
+
+**XI 1884** — Majątek na sprzedaż w berlińskiej gazecie. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
 
 **1887** — 70 uczniów i jeden nauczyciel. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
@@ -1060,6 +1062,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Königlich Preußischer Staats-Anzeiger, 21 IX 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H272VASR2C6EMMS3EL376ZD2EHMXASW4?issuepage=19) · DE  
    gospodarstwo nr 5 barona von Hoevella — Odczyt ze skanu · XII 2026
+
+133. [Norddeutsche Allgemeine Zeitung, 12 XI 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4) · DE  
+   S. 4: ogłoszenie o sprzedaży majątku Woltersdorf. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
