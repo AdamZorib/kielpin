@@ -228,7 +228,7 @@ W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część
 
 ### Pociąg w zaspie
 
-1 września 1902 roku ruszyła kolej z Człuchowa w stronę Przechlewa, na początku tylko dla towarów. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Podróżnych miała zabierać od 1 listopada. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) W lutym 1903 roku, we wtorek wieczorem, pociąg utknął w śniegu w szczerym polu między Kiełpinem a Człuchowem. Wysłano parowóz na pomoc. Zanim dojechał, sam wypadł z szyn. Podróżnych zabrał w końcu inny pociąg. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
+1 września 1902 roku ruszyła kolej z Człuchowa w stronę Przechlewa, na początku tylko dla towarów. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Od 1 listopada zabierała też podróżnych. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) W lutym 1903 roku, we wtorek wieczorem, pociąg utknął w śniegu w szczerym polu między Kiełpinem a Człuchowem. Wysłano parowóz na pomoc. Zanim dojechał, sam wypadł z szyn. Podróżnych zabrał w końcu inny pociąg. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
 ![Stacja bez pociągów](assets/stacja2025.webp)
 
@@ -452,7 +452,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1902** — Rusza kolej. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
-**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Zaczyna się ruch pasażerów. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **II 1903** — Pociąg w zaspie. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
@@ -1070,6 +1070,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
    S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+135. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
