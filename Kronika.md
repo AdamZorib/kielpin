@@ -110,7 +110,7 @@ Ogłoszenie dziedzica w dzienniku urzędowym. [17](https://www.digitale-sammlun
 
 ### Pożyczka i sąd
 
-W sierpniu 1838 roku Klamroth z Kiełpina szukał przez berlińską gazetę 500 talarów pożyczki. Zabezpieczeniem miało być „wiejskie gospodarstwo bez długów”. Czyje, nie napisał. Podpisał się „Amtmann”. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DY6UM72VKYTM5ICO5DNGIJXUA7NZADQ?issuepage=12) Tak często tytułowano dzierżawców i zarządców dużych majątków. W 1857 roku Klamroth był już właścicielem dóbr. Na własną prośbę przestał wtedy być u siebie oskarżycielem policyjnym, czyli urzędnikiem od drobnych wykroczeń. [131](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) Czy to ten sam człowiek, źródła nie mówią.
+W sierpniu 1838 roku Klamroth z Kiełpina szukał przez berlińską gazetę 500 talarów pożyczki. Zabezpieczeniem miało być „wiejskie gospodarstwo bez długów”. Czyje, nie napisał. Podpisał się „Amtmann”. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DY6UM72VKYTM5ICO5DNGIJXUA7NZADQ?issuepage=12) Tak często tytułowano dzierżawców i zarządców dużych majątków. W 1857 roku Klamroth był już właścicielem dóbr. Na własną prośbę przestał wtedy być u siebie oskarżycielem policyjnym, czyli urzędnikiem od drobnych wykroczeń. Zastąpił go Stegmann, zarządca urzędu domen w Człuchowie. [131](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) Czy to ten sam człowiek, źródła nie mówią.
 
 Kiełpin miał też własny sąd dworski, wspólny z sąsiednim Kiełpinkiem. We wrześniu 1839 roku ogłoszono, że sprawami tego sądu zajmie się sąd w Człuchowie, na razie do odwołania. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UEPA2XWMCWQ4CL6IPJH6EV6NCZOKTBY3?issuepage=2)
 
@@ -1100,7 +1100,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    sąd dóbr Hasseln i Woltersdorff oddany sądowi w Człuchowie — Odczyt ze skanu · XII 2026
 
 131. [Amtsblatt der Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) · DE  
-   Klamroth przestaje być oskarżycielem policyjnym — Tekst rozpoznany maszynowo · XII 2026
+   s. 267: Klamroth przestaje być oskarżycielem policyjnym, obowiązki przejmuje Stegmann — Odczyt ze skanu · XII 2026
 
 132. [Königlich Preußischer Staats-Anzeiger, 21 IX 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H272VASR2C6EMMS3EL376ZD2EHMXASW4?issuepage=19) · DE  
    gospodarstwo nr 5 barona von Hoevella — Odczyt ze skanu · XII 2026
