@@ -106,6 +106,12 @@ W 1832 roku majątek był do wydzierżawienia, razem z sąsiednim Kiełpinkie
 
 Ogłoszenie dziedzica w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=504)
 
+### Pożyczka i sąd
+
+W sierpniu 1838 roku Klamroth z Kiełpina szukał przez berlińską gazetę 500 talarów pożyczki. Zabezpieczeniem miało być „wiejskie gospodarstwo bez długów”. Czyje, nie napisał. Podpisał się „Amtmann”. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DY6UM72VKYTM5ICO5DNGIJXUA7NZADQ?issuepage=12) Tak często tytułowano dzierżawców i zarządców dużych majątków. W 1857 roku Klamroth był już właścicielem dóbr. Na własną prośbę przestał wtedy być u siebie oskarżycielem policyjnym, czyli urzędnikiem od drobnych wykroczeń. [131](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) Czy to ten sam człowiek, źródła nie mówią.
+
+Kiełpin miał też własny sąd dworski, wspólny z sąsiednim Kiełpinkiem. We wrześniu 1839 roku ogłoszono, że sprawami tego sądu zajmie się sąd w Człuchowie, na razie do odwołania. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UEPA2XWMCWQ4CL6IPJH6EV6NCZOKTBY3?issuepage=2)
+
 ### Daer i towarzysze
 
 W 1849 roku Michael Daer z Woltersdorfu wysłał petycję do parlamentu w Berlinie. Podpisali ją też jego „towarzysze”. Chcieli zmienić ustawę o nadawaniu ziemi na własność. Dołączyli trzy załączniki. [19](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=308) Odpowiedzi nie znaleźliśmy.
@@ -135,6 +141,10 @@ We wrześniu 1867 roku sąd ogłosił, że sprzeda majątek barona Paula von Ho
 ![Co do feniga](assets/licytacja1867.webp)
 
 Sąd ogłasza przymusową sprzedaż majątku barona. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178)
+
+### Gospodarstwo numer 5
+
+W 1867 roku do barona von Hoevella należało też gospodarstwo numer 5. Wyceniono je na 9358 talarów i wyznaczono licytację na 2 kwietnia 1868 roku. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H272VASR2C6EMMS3EL376ZD2EHMXASW4?issuepage=19) W listopadzie tego roku mieli je już Fritz Hammer i jego żona Louise z domu Bertram. Znów szło pod młotek, a wycena była niższa: 7708 talarów, 8 srebrnych groszy i 9 fenigów. Licytację wyznaczono na 24 maja 1869 roku. [24](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700)
 
 ### Kowal chce do miasta
 
@@ -400,6 +410,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IX 1832** — Przetarg na dzierżawę majątku. [17](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=504)
 
+**IX 1839** — Sprawy sądu dworskiego przejmuje sąd w Człuchowie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UEPA2XWMCWQ4CL6IPJH6EV6NCZOKTBY3?issuepage=2)
+
 **1849** — Michael Daer pisze do parlamentu. [19](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=308)
 
 **23 I 1866** — Folwark dostaje nazwę Elsenhof. [102](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=36)
@@ -407,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 VII 1866** — Dobosz Balkau ginie pod Sadową. [22](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153)
 
 **7 IX 1867** — Sąd ogłasza licytację majątku barona. [23](https://www.digitale-sammlungen.de/de/view/bsb10486501?page=1178)
+
+**24 V 1869** — Termin licytacji gospodarstwa Hammerów. [24](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=700)
 
 **1870/1871** — Skarga kowala Senskego na Chojnice. [26](https://www.digitale-sammlungen.de/de/view/bsb10517833?page=390)
 
@@ -1034,6 +1048,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    Kiełpin: wykaz robót. — Strona internetowa · XII 2026
+
+129. [Berlinische Nachrichten, 11 VIII 1838](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DY6UM72VKYTM5ICO5DNGIJXUA7NZADQ?issuepage=12) · DE  
+   Klamroth szuka pożyczki — Odczyt ze skanu · XII 2026
+
+130. [Justiz-Ministerialblatt, 6 IX 1839](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UEPA2XWMCWQ4CL6IPJH6EV6NCZOKTBY3?issuepage=2) · DE  
+   sąd dóbr Hasseln i Woltersdorff oddany sądowi w Człuchowie — Odczyt ze skanu · XII 2026
+
+131. [Amtsblatt der Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) · DE  
+   Klamroth przestaje być oskarżycielem policyjnym — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Königlich Preußischer Staats-Anzeiger, 21 IX 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H272VASR2C6EMMS3EL376ZD2EHMXASW4?issuepage=19) · DE  
+   gospodarstwo nr 5 barona von Hoevella — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
