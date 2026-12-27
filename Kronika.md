@@ -184,11 +184,15 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Dzierżawca kupuje majątek
 
-W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) Kto mu go sprzedał, gazeta nie napisała. Kupca szukano już w listopadzie 1884 roku. Według ogłoszenia majątek miał około 5000 mórg, czyli mniej więcej 1250 hektarów, parową gorzelnię i mleczarnię. Chciano go sprzedać jak najszybciej. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
+W styczniu 1888 roku gazeta z Torunia podała, że majątek w Kiełpinie ma nowego właściciela. Rakow z Dammlang w powiecie wałeckim był dotąd dzierżawcą, czyli gospodarzył na cudzej ziemi. Za Kiełpin dał 270 tysięcy marek. Majątek miał wtedy około tysiąca hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1) W poprzednim numerze ta sama gazeta podała, że majątek należał do Löwego z Berlina. [145](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1) Kupca szukano już w listopadzie 1884 roku. Według ogłoszenia majątek miał około 5000 mórg, czyli mniej więcej 1250 hektarów, parową gorzelnię i mleczarnię. Chciano go sprzedać jak najszybciej. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YO7RVYU2VBVD7VKKHXFXOO3MZKVOK2U?issuepage=4)
 
 ![„Rittergut Woltersdorf”](assets/u_kupno1888.webp)
 
 Po polsku: dobra rycerskie Woltersdorf, czyli Kiełpin. Cała wiadomość o sprzedaży. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
+
+### Ptaki z azjatyckich stepów
+
+Na początku lipca 1888 roku gazeta podała, że na polach Kiełpina widziano „azjatyckie kury stepowe”. [146](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_158_153745/page/n2) Były to pustynniki, ptaki, które żyją na stepach Azji. Tego roku dużo ich przyleciało do Niemiec, najwięcej na północ. 25 maja minister rolnictwa kazał je chronić w państwowych lasach. Znawcy ptaków uważali, że mogą zostać na stałe i że będzie można na nie polować. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_126_153669/page/n2)
 
 ### Lokal wyborczy w Kiełpinie
 
@@ -467,6 +471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — 70 uczniów i jeden nauczyciel. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 **I 1888** — Rakow kupuje majątek za 270 tysięcy marek. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_020_153475/page/n1)
+
+**VII 1888** — Na polach widać pustynniki, ptaki ze stepów Azji. [146](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_158_153745/page/n2)
 
 **2 XII 1890** — Wyborcy z Czarnoszyc muszą głosować w Kiełpinie. [137](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
@@ -1140,6 +1146,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [„Rynek Kolejowy”, 28 VII 2023](https://www.rynek-kolejowy.pl/wiadomosci/pociagi-towarowe-wrocily-na-linie-czluchow--przechlewo-film-114493.html) · PL  
    Pierwsze wagony-cysterny dotarły do Sąpolna 25 lipca 2023 roku, na bocznicę prywatnej firmy. — Odczyt 27 XII 2026
+
+145. [„Thorner Presse”, nr 19, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa z 19 stycznia: majątek Woltersdorf, własność Löwego z Berlina, kupuje Rakow. Nazwisko kupca wydrukowano tu „Reckow”. — Odczyt ze skanu · XII 2026
+
+146. [„Thorner Presse”, nr 158, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_158_153745/page/n2) · DE  
+   S. 3, wiadomość z powiatu z 4 lipca: „asiatische Steppenhühner” na polach Woltersdorf. — Odczyt ze skanu · XII 2026
+
+147. [„Thorner Presse”, nr 126, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_126_153669/page/n2) · DE  
+   S. 3: pismo ministra rolnictwa z 25 maja o ochronie pustynnika, po łacinie Syrrhaptes paradoxus. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
