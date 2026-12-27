@@ -406,7 +406,7 @@ W lipcu 2009 roku pewien człowiek z Człuchowa jechał rowerem na jagody. Po
 
 ### Dziś
 
-W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi już nie jeżdżą. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi z podróżnymi już nie jeżdżą. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
 W wykazie zabytków gminy zapisano dawny folwark z lat 1900–1938, park i pałac. Przy pałacu stoi data 1907, ze znakiem zapytania. W Kiełpinku zapisano drugi pałac i starą lodownię. [86](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
