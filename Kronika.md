@@ -12,7 +12,9 @@ Wieś pojawia się w źródłach w 1352 roku, i to przypadkiem. Mieszkańcy 
 
 ### Dokument wsi z 1355 roku
 
-13 lipca 1355 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich de Thaba wydał dokument. Sołtys Henryk Steynberg dostał 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do zasiedlenia. Sześć było jego. Gospodarze mieli płacić z łanu osiem [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury i pracować dla zamku trzy dni w roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+13 lipca 1355 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich de Thaba wydał dokument. Henryk Steynberg, najpewniej sołtys, dostał 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do zasiedlenia. Sześć było jego. Gospodarze mieli płacić z łanu osiem [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury i pracować dla zamku trzy dni w roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-53)
 
 Komtur dopisał, że nie chce zapomnieć o duszach wiernych. Dał księdzu cztery łany. A kościołowi świętego Andrzeja całe jezioro Culpin. Sołtys i ksiądz mogli w nim łowić, ale tylko małym sprzętem i na własny stół. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół świętego Andrzeja stoi w Kiełpinie do dziś. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
@@ -20,9 +22,19 @@ Komtur dopisał, że nie chce zapomnieć o duszach wiernych. Dał księdzu czte
 
 Dokument wsi, dwa fragmenty tej samej strony. Druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### Cała wieś dla rycerza
+### Dwanaście łanów dla Jakuba
 
-Równo dwadzieścia pięć lat później, 13 lipca 1380 roku, wielki mistrz oddał całą wieś rycerzowi. Dostał ją Jakub von Gunttirsberg, z ziemią, jeziorem i prawem do wyboru księdza. Miał za to służyć zbrojnie. Danina była niska, tylko [szefel](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa z zajętego łanu, a do tego co roku funt wosku i jeden fenig. „Bo rola jest tam licha”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+12 listopada 1375 roku wielki mistrz Winrich von Kniprode dał dwanaście łanów w Kiełpinie Jakubowi von Waltersdorff. Jakub nazywał się tak samo jak wieś, bo po niemiecku był to Woltersdorf. Ziemię dostał na zawsze, dla siebie i dzieci, ale za służbę. Na wezwanie miał stawić się w pancerzu, na koniu wartym sześć grzywien. Miał też pomagać, kiedy zakon budował nowe zamki, naprawiał stare albo je burzył. [148](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-110)
+
+Co roku na świętego Marcina, 11 listopada, oddawał dwanaście [szefli](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa i funt wosku. Do tego jednego feniga z Kolonii albo pięć pruskich, na znak, kto tu jest panem. [148](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Pięć lat później całą wieś dostał inny Jakub, von Gunttirsberg. Miał wykupić łany wolne od czynszu od ludzi, którzy je trzymali. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Najpewniej chodziło o te dwanaście.
+
+### Cała wieś dla jednego pana
+
+13 lipca 1380 roku, równo dwadzieścia pięć lat po pierwszym dokumencie, wielki mistrz oddał całą wieś jednemu człowiekowi. Dostał ją Jakub von Gunttirsberg, z ziemią, jeziorem i prawem do wyboru księdza. Miał za to służyć zbrojnie. Danina była niska, tylko [szefel](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa z zajętego łanu, a do tego co roku funt wosku i jeden fenig. „Bo rola jest tam licha”. Był też warunek. Gdyby Jakub albo jego dziedzic nie chciał sam objąć wsi, miała wrócić do zakonu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument z 1380 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-130) · [Cały dokument z 1401 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-157)
 
 ![„Rola jest tam licha”](assets/gunttirsberg1380.webp)
 
@@ -38,7 +50,7 @@ Mistrz był w drodze, więc list go gonił. Po drodze dopisywano na nim dzień 
 
 ### Wieś na sprzedaż, ale nie mnichom
 
-Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, nie wiemy. W [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#marcin), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewie podobną daninę nazywano owsem niewieścim. [99](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może chodziło o to samo.
+Güntersbergowie oddawali zakonowi z tej wsi owies, najpewniej ten sam, który zapisano w dokumencie z 1380 roku. 4 lipca 1439 roku wielki mistrz im go darował. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160) Sprawa jednak wracała. Do ich listu z około 1440 roku dołączono kartkę o „owsie panieńskim” z „Wolterstorp koło Człuchowa”. [90](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=164) Dlaczego owies tak się nazywał, list nie mówi. W [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#marcin), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewie podobną daninę nazywano owsem niewieścim. Ksiądz Paul Panske uważał, że płacono go za to, że ziemię mogła odziedziczyć córka. [99](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może tu chodziło o to samo.
 
 Potem Eckart von Güntersberg zaczął szukać kupca na wieś. W grudniu 1446 roku następny mistrz odpisał mu z Człuchowa, że nie ma nic przeciwko temu, żeby kupił ją krzyżacki urzędnik ze Świdwina. [92](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=198)
 
@@ -422,17 +434,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 VII 1355** — Dokument wsi. Jezioro dostaje kościół świętego Andrzeja. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**13 VII 1380** — Wielki mistrz daje wieś rycerzowi Jakubowi. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**12 XI 1375** — Dwanaście łanów dla Jakuba von Waltersdorff. [148](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**13 VII 1380** — Wielki mistrz daje wieś Jakubowi von Gunttirsberg. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **14 VII 1401** — Wieś dostaje Henryk von Güntersberg. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**22 I 1429** — List o dwóch braciach z „Walterstorff”. [7](https://archive.org/details/oapen-20.500.12657-47746)
+**22 I 1429** — List o dwóch braciach von Güntersberg, panach wsi „Walterstorff”. [7](https://archive.org/details/oapen-20.500.12657-47746)
 
 **4 VII 1439** — Wielki mistrz darowuje owies z wsi. [91](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=160)
 
 **19 VII 1448** — Wieś można sprzedać, ale nie kartuzom. [93](https://www.digitale-sammlungen.de/de/view/bsb11575533?page=217)
 
-**1566** — Data na dzwonie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
+**1566** — Data na dzwonie, który wisi w kiełpińskiej dzwonnicy. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81776)
 
 **1570** — Z 60 łanów 34 są puste. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
@@ -569,17 +583,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 250 | Bez Kiełpinka: wieś 14, dwór 236. Z Kiełpinkiem 424. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [58](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [59](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/143/) |
 | 1933 | 316 | Gmina połączona z Kiełpinkiem. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 322 | Gmina połączona z Kiełpinkiem. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 395 | Wieś. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
+| 2002 | 395 | Spis powszechny. Najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
 | 2021 | 376 | Spis powszechny. Najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) |
 | 2025 | 242 | Sam Kiełpin. Kiełpinek osobno: 168. Zameldowani na stałe, dane gminy. [87](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
-**Henryk Steynberg** — sołtys, 1355 rok
+**Henryk Steynberg** — najpewniej sołtys, 1355 rok
 
 **Heinrich de Thaba** — komtur, wydał dokument wsi
 
-**Jakub von Gunttirsberg** — rycerz, dostał wieś w 1380 roku
+**Jakub von Waltersdorff** — dostał dwanaście łanów w 1375 roku
+
+**Jakub von Gunttirsberg** — dostał wieś w 1380 roku
 
 **Borchard i Eckart von Güntersberg** — bracia, panowie wsi w 1429 roku
 
@@ -1156,6 +1172,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 147. [„Thorner Presse”, nr 126, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_126_153669/page/n2) · DE  
    S. 3: pismo ministra rolnictwa z 25 maja o ochronie pustynnika, po łacinie Syrrhaptes paradoxus. — Odczyt ze skanu · XII 2026
 
+148. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 110](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 124 (obraz 146): dwanaście łanów dla Jakuba von Waltersdorff, Człuchów, 12 XI 1375. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1355, 1380 i 1429 znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1355, 1380 i 1429 znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Kiełpina, w: Ziemia Czarne, https://adamzorib.github.io/kielpin/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
