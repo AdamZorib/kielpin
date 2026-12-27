@@ -58,7 +58,7 @@ Dzwon w kiełpińskiej dzwonnicy ma datę 1566. Być może wisiał najpierw w 
 
 ### Więcej niż połowa pusta
 
-W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. Wieś miała karczmę i kościół. Do parafii należały też Polnica i Czarnoszyce. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+W 1570 roku z 60 łanów 34 leżały puste. Dziedzicem był Karsten Manteuffel. To najpewniej ten sam Christian Manteuffel z Woltersdorfu, który wtedy był świadkiem przy powołaniu [pastora w Człuchowie](https://adamzorib.github.io/loza/#swiadek). Wieś miała karczmę i kościół. Do parafii należały też Polnica i Czarnoszyce. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 ### Bez księdza
 
@@ -246,7 +246,7 @@ Stacja Kiełpin na linii z Człuchowa do Przechlewa. Fot. Arbvter, CC BY-SA 4.0
 
 ### Parafia wraca
 
-26 marca 1905 roku biskup przywrócił w Kiełpinie parafię. Należały do niej Polnica, Czarnoszyce i sześć innych miejsc. Proboszcz miał mieszkać w Kiełpinie. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Według opracowania gminnego kościół w Kiełpinie włączono jednak do parafii w Polnicy. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html)
+26 marca 1905 roku biskup przywrócił w Kiełpinie parafię. Należały do niej Polnica, Czarnoszyce i sześć innych miejsc. Proboszcz miał mieszkać w Kiełpinie. [9](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Zamieszkał jednak najpewniej w Polnicy. Według opracowania gminnego kościół w Kiełpinie włączono do tamtejszej parafii. [2](http://archiwum.ugczluchow.pl/rys-historyczny-kielpin.html) W 1911 roku gazeta pisała o [proboszczu Hundrieserze z Polnicy](https://adamzorib.github.io/polnica/#wiec1911).
 
 ![Parafia wraca](assets/parafia1905.webp)
 
