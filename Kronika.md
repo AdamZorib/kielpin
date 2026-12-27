@@ -40,7 +40,7 @@ Co roku na świętego Marcina, 11 listopada, oddawał dwanaście [szefli](https:
 
 Wielki mistrz daje całą wieś Jakubowi von Gunttirsberg. Druk z 1921 roku. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W 1401 roku inny wielki mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg, najpewniej z tej samej rodziny co Jakub. Rola dalej była licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1401 roku inny wielki mistrz, Konrad von Jungingen, powtórzył nadanie. Wieś miał już Henryk von Güntersberg, najpewniej z tej samej rodziny co Jakub. Rola dalej była licha. Zdania o powrocie wsi do zakonu już w nim nie ma. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### List goni wielkiego mistrza
 
@@ -719,7 +719,7 @@ W 1895 roku Rakow chciał go podzielić na małe gospodarstwa, „z małym ka
 
 ## Woltersdorf im Kreis Schlochau
 
-Kiełpin, bis 1945 Woltersdorf, liegt nördlich von Schlochau. Am 13. Juli 1355 gab der Komtur Heinrich de Thaba dem Schulzen Heinrich Steynberg 60 Hufen und schenkte den See Culpin der Kirche des heiligen Andreas. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Vom See kommt vermutlich der polnische Name. Seit 1380 gehörte das Dorf der Familie von Güntersberg. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 heißt es „Colpin alias Wolterszdorff“, mehr als die Hälfte der Hufen lag wüst. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+Kiełpin, bis 1945 Woltersdorf, liegt nördlich von Schlochau. Am 13. Juli 1355 gab der Komtur Heinrich de Thaba dem Heinrich Steynberg, vermutlich Schulze, 60 Hufen und schenkte den See Culpin der Kirche des heiligen Andreas. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Vom See kommt vermutlich der polnische Name. Seit 1380 gehörte das Dorf der Familie von Güntersberg. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 heißt es „Colpin alias Wolterszdorff“, mehr als die Hälfte der Hufen lag wüst. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 Anton von dem Borne, 1729 hier geboren, verkaufte das Gut wegen Schulden und musste in Dienst gehen. [10](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) Der Tambour Johann Friedrich Balkau fiel 1866 bei Sadowa. [22](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153) Seit etwa 1888 gehörte das Gut der Familie Rakow. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) Im Februar 1903 blieb der Zug zwischen Woltersdorf und Schlochau im Schnee stecken. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
