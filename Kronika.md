@@ -240,9 +240,9 @@ W 1903 roku dobrami rządziła już wdowa. Miała 1215 hektarów, 47 koni, 79 
 
 1 września 1902 roku ruszyła kolej z Człuchowa w stronę Przechlewa, na początku tylko dla towarów. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Od 1 listopada zabierała też podróżnych. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) W lutym 1903 roku, we wtorek wieczorem, pociąg utknął w śniegu w szczerym polu między Kiełpinem a Człuchowem. Wysłano parowóz na pomoc. Zanim dojechał, sam wypadł z szyn. Podróżnych zabrał w końcu inny pociąg. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370383/page/n1/mode/1up)
 
-![Stacja bez pociągów](assets/stacja2025.webp)
+![Stacja bez podróżnych](assets/stacja2025.webp)
 
-Stacja Kiełpin na nieczynnej linii do Miastka. Fot. Arbvter, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
+Stacja Kiełpin na linii z Człuchowa do Przechlewa. Fot. Arbvter, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg)
 
 ### Parafia wraca
 
@@ -406,7 +406,7 @@ W lipcu 2009 roku pewien człowiek z Człuchowa jechał rowerem na jagody. Po
 
 ### Dziś
 
-W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi z podróżnymi już nie jeżdżą. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
+W 2021 roku spis naliczył w Kiełpinie 376 osób, najpewniej razem z Kiełpinkiem. [1](https://www.polskawliczbach.pl/wies_Kielpin_czluchow_pomorskie) Pociągi osobowe przestały tędy jeździć w 1991 roku. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Tor leży nadal. [83](https://commons.wikimedia.org/wiki/File:Stacja_Kie%C5%82pin_na_LK413.jpg) W lipcu 2023 roku wróciły na niego pociągi towarowe do [Sąpolna](https://adamzorib.github.io/sapolno/#dzis). [144](https://www.rynek-kolejowy.pl/wiadomosci/pociagi-towarowe-wrocily-na-linie-czluchow--przechlewo-film-114493.html) Na zdjęciu z 2023 roku ścianę kościoła podpierają trzy długie belki. [81](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Kie%C5%82pinie.jpg)
 
 W wykazie zabytków gminy zapisano dawny folwark z lat 1900–1938, park i pałac. Przy pałacu stoi data 1907, ze znakiem zapytania. W Kiełpinku zapisano drugi pałac i starą lodownię. [86](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -1134,6 +1134,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566) · PL  
    S. 2: dwadzieścioro pięcioro dzieci na koloniach w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 23 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) · PL  
+   Koniec linii Człuchów–Przechlewo–Słosinko: ostatni pociąg osobowy i towarowy, rozbiórka torów. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [„Rynek Kolejowy”, 28 VII 2023](https://www.rynek-kolejowy.pl/wiadomosci/pociagi-towarowe-wrocily-na-linie-czluchow--przechlewo-film-114493.html) · PL  
+   Pierwsze wagony-cysterny dotarły do Sąpolna 25 lipca 2023 roku, na bocznicę prywatnej firmy. — Odczyt 27 XII 2026
 
 ## O opracowaniu
 
